@@ -1,0 +1,193 @@
+{
+  "jp": {
+    "entries": 1107,
+    "compressed": 971,
+    "flags_changed": 0,
+    "raw_changed": {},
+    "disk_growth": 0,
+    "larger_count": 0,
+    "largest_growth": {
+      "appkeep.bmd": 0,
+      "btldata/battlekeep.bop": 0,
+      "btldata/enemy/ep001.bop": 0,
+      "btldata/enemy/ep002.bop": 0,
+      "btldata/enemy/ep003.bop": 0
+    },
+    "expanded": [],
+    "over_95pct": 4,
+    "new_alignment_risks": {
+      "2048": [],
+      "4096": [],
+      "65536": []
+    },
+    "closest": {
+      "cfdata/e9025.e": 701,
+      "btldata/voice/bos06.csf": 2915,
+      "btldata/voice/em26.csf": 3347,
+      "btldata/voice/em14.csf": 5024,
+      "btldata/voice/em13.csf": 5065,
+      "btldata/voice/bos05.csf": 5725
+    },
+    "hypothetical_appkeep_fonts_event_and_input": {
+      "event": "cfdata/e6060_040.e",
+      "fixed": 62179296,
+      "total": 152473091
+    }
+  },
+  "v100": {
+    "entries": 1107,
+    "compressed": 971,
+    "flags_changed": 547,
+    "raw_changed": {
+      "p1.fnt": -48100,
+      "p1_g.fnt": -149528
+    },
+    "disk_growth": 122068260,
+    "larger_count": 543,
+    "largest_growth": {
+      "cfdata/e6060_040.e": 1501099,
+      "appkeep.bmd": 1446341,
+      "cfdata/e6060_030.e": 1408438,
+      "cfdata/bqf01.e": 1325188,
+      "cfdata/e6060_010.e": 1257228
+    },
+    "expanded": [
+      "cfdata/e0020.e",
+      "cfdata/e0020_010.e",
+      "cfdata/e0020_030.e",
+      "cfdata/e0020_040.e",
+      "cfdata/e0020_050.e",
+      "cfdata/e0020_060.e",
+      "cfdata/e0020_065.e",
+      "cfdata/e0020_070.e"
+    ],
+    "over_95pct": 17,
+    "new_alignment_risks": {
+      "2048": [
+        "cfdata/e0020.e",
+        "cfdata/e0020_010.e",
+        "cfdata/e0020_030.e",
+        "cfdata/e0020_040.e",
+        "cfdata/e0020_050.e",
+        "cfdata/e0020_060.e",
+        "cfdata/e0020_065.e",
+        "cfdata/e0020_070.e",
+        "cfdata/e5130_010.e"
+      ],
+      "4096": [
+        "cfdata/e0020.e",
+        "cfdata/e0020_010.e",
+        "cfdata/e0020_030.e",
+        "cfdata/e0020_040.e",
+        "cfdata/e0020_050.e",
+        "cfdata/e0020_060.e",
+        "cfdata/e0020_065.e",
+        "cfdata/e0020_070.e",
+        "cfdata/e5130_010.e"
+      ],
+      "65536": [
+        "cfdata/e0020.e",
+        "cfdata/e0020_010.e",
+        "cfdata/e0020_030.e",
+        "cfdata/e0020_040.e",
+        "cfdata/e0020_050.e",
+        "cfdata/e0020_060.e",
+        "cfdata/e0020_065.e",
+        "cfdata/e0020_070.e"
+      ]
+    },
+    "closest": {
+      "cfdata/e0020_010.e": -197133,
+      "cfdata/e0020.e": -197120,
+      "cfdata/e0020_060.e": -134695,
+      "cfdata/e0020_070.e": -134685,
+      "cfdata/e0020_030.e": -124065,
+      "cfdata/e0020_040.e": -98438
+    },
+    "hypothetical_appkeep_fonts_event_and_input": {
+      "event": "cfdata/e6060_040.e",
+      "fixed": 61981668,
+      "total": 153776562
+    }
+  },
+  "v101": {
+    "entries": 1107,
+    "compressed": 971,
+    "flags_changed": 539,
+    "raw_changed": {
+      "p1.fnt": -48100,
+      "p1_g.fnt": -149528
+    },
+    "disk_growth": 118737655,
+    "larger_count": 543,
+    "largest_growth": {
+      "cfdata/e6060_040.e": 1501099,
+      "appkeep.bmd": 1446341,
+      "cfdata/e6060_030.e": 1408438,
+      "cfdata/bqf01.e": 1325188,
+      "cfdata/e6060_010.e": 1257228
+    },
+    "expanded": [],
+    "over_95pct": 13,
+    "new_alignment_risks": {
+      "2048": [
+        "cfdata/e5130_010.e"
+      ],
+      "4096": [
+        "cfdata/e5130_010.e"
+      ],
+      "65536": []
+    },
+    "closest": {
+      "cfdata/e9025.e": 701,
+      "cfdata/e5130_010.e": 1168,
+      "btldata/voice/bos06.csf": 2915,
+      "btldata/voice/em26.csf": 3347,
+      "btldata/voice/em14.csf": 5024,
+      "btldata/voice/em13.csf": 5065
+    },
+    "hypothetical_appkeep_fonts_event_and_input": {
+      "event": "cfdata/e6060_040.e",
+      "fixed": 61981668,
+      "total": 153776562
+    }
+  },
+  "v102": {
+    "entries": 1107,
+    "compressed": 971,
+    "flags_changed": 0,
+    "raw_changed": {
+      "p1.fnt": -48100,
+      "p1_g.fnt": -149528
+    },
+    "disk_growth": 14007775,
+    "larger_count": 525,
+    "largest_growth": {
+      "appkeep.bmd": 258669,
+      "cfdata/e6060_040.e": 181049,
+      "cfdata/rtd01.e": 174979,
+      "cfdata/e6060_030.e": 165289,
+      "cfdata/e6060_010.e": 161110
+    },
+    "expanded": [],
+    "over_95pct": 4,
+    "new_alignment_risks": {
+      "2048": [],
+      "4096": [],
+      "65536": []
+    },
+    "closest": {
+      "cfdata/e9025.e": 701,
+      "btldata/voice/bos06.csf": 2915,
+      "btldata/voice/em26.csf": 3347,
+      "btldata/voice/em14.csf": 5024,
+      "btldata/voice/em13.csf": 5065,
+      "btldata/voice/bos05.csf": 5725
+    },
+    "hypothetical_appkeep_fonts_event_and_input": {
+      "event": "cfdata/e6060_040.e",
+      "fixed": 61981668,
+      "total": 152456512
+    }
+  }
+}

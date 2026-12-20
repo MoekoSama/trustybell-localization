@@ -1,0 +1,71 @@
+{
+  "changes": {
+    "cfdata/e0020.e": {
+      "old": 3795928,
+      "new": 3488276,
+      "decoded": 3598808,
+      "toc_offset": 20292,
+      "old_sha256": "db39826f8459d9ffe9f0872f5ea46ba09aa8baabe715108ba16523fdbc125102",
+      "new_sha256": "3099821a0b844b7c98df419c35405d89cd151dcbe42accda82bc9771f3683da0"
+    },
+    "cfdata/e0020_010.e": {
+      "old": 3796009,
+      "new": 3488402,
+      "decoded": 3598876,
+      "toc_offset": 20340,
+      "old_sha256": "62187b982ee89080ae8400b7d5e15d46b2d3c04eedfbfeaf67f5f376492db0b6",
+      "new_sha256": "437d1026d36cc756f386b58053bedd020edbdd032cbf2e4af46b9070d0eccfc0"
+    },
+    "cfdata/e0020_030.e": {
+      "old": 7385097,
+      "new": 6887893,
+      "decoded": 7261032,
+      "toc_offset": 20436,
+      "old_sha256": "13f82378720a6d6ca3dd14f044dd5974fc4cba2c74ebce7e158eabafab30a8b2",
+      "new_sha256": "d1cf2d68e4a3d9376ded989823325996f17c24ca0204c38fd8499fe1eb9f7cba"
+    },
+    "cfdata/e0020_040.e": {
+      "old": 7448326,
+      "new": 6964059,
+      "decoded": 7349888,
+      "toc_offset": 20484,
+      "old_sha256": "32b1c21021932be9bac34e836713a138798f1842fa55a7ac94f7f9745512f930",
+      "new_sha256": "c56de538375c71747eeb5d530987a4a7870d5d9b24e5c1e90afd147094e18f2a"
+    },
+    "cfdata/e0020_050.e": {
+      "old": 7159447,
+      "new": 6765940,
+      "decoded": 7133020,
+      "toc_offset": 20532,
+      "old_sha256": "32b970dbba5e16d47c5cc36acfa3673b749ae23c5c9125769a1c62c3936d13b7",
+      "new_sha256": "8c250e6792b6ee53acc1b0b60db2514adf2bea77209ec2a3367ade40edb9449c"
+    },
+    "cfdata/e0020_060.e": {
+      "old": 6879979,
+      "new": 6411689,
+      "decoded": 6745284,
+      "toc_offset": 20580,
+      "old_sha256": "cb77886afdd85b93374e23293076a661c29f8150c210e1b50ff5e1773462fe46",
+      "new_sha256": "3d40764ee3c2a3e0f93cc4a08b381720ef9028d68f68c20c9c3c32aa594a487a"
+    },
+    "cfdata/e0020_065.e": {
+      "old": 6911061,
+      "new": 6507085,
+      "decoded": 6863020,
+      "toc_offset": 20628,
+      "old_sha256": "4edff618943123e8aebb71c6f15c835c8c318071b72c8e42a6a070f48e68cf08",
+      "new_sha256": "90f1d863ae55b79f3468f1c09d906c6962896ce051010525028a50e50b2394cc"
+    },
+    "cfdata/e0020_070.e": {
+      "old": 6880169,
+      "new": 6412067,
+      "decoded": 6745484,
+      "toc_offset": 20676,
+      "old_sha256": "9641394911579d3898796f78887ac6b39ac5583fb18540e00de0e5cf7687c0c0",
+      "new_sha256": "e9e01410382e8b99a0e6bf0654b184664f4116bdd06721a5221a7d12933f867e"
+    }
+  },
+  "toc_sha256": "a694af58ee1f388f9f23e2d4dd7b98f7a37dcf7ea4cd93c7fbaebc9112fcbb96",
+  "OpeningFix-v1.0.1": "d404f8e79a2fef3f82ef4db845c953bc8926d2e44bb3fdd2dba8d373a091aeb6",
+  "Rollback-v1.0": "687175f2ded40b6617852c5f521ae10da736f01dede57ecaaa005ed94b8b0ab6"
+}

@@ -1,0 +1,22 @@
+{
+  "CN": {
+    "executable": "e23bfaafc248b0f8c80d73ce82ebb144991cc64fc401ffa488635162de49fbf4",
+    "archive": "3bb891a9fbfca68c602a4b3cdeee3c7ba3ff27bf57bb4ee73a3af335d6b9e209",
+    "bytes": 1456411
+  },
+  "HP": {
+    "executable": "a6e94c6619c53c6847fbca371aa2e6873418efb016fb998c6c46fab0904cd6b7",
+    "archive": "db6fd989c219f0e77f6322fc63120d76dabeeffa1760c9bd4bc9fa11b5465e88",
+    "bytes": 1456411
+  },
+  "Life": {
+    "executable": "e48652f28a2bb3b66d0334a981a1ab6b9d963803b8976de57349f46e31edf079",
+    "archive": "06c0bcb6a31b49ef0c32ef6df7a2059ce370db0dc9ecbb58e3fb02d4a6604af0",
+    "bytes": 1456412
+  },
+  "Rollback": {
+    "executable": "33c5353590b35526d978351e58339d504313a33266d43b74ecdb8fa2dbb4d93e",
+    "archive": "4aa705aa71bfd3c2ce4b5a59d5ecff902130ecaae72d160957fa6622f079c61c",
+    "bytes": 1456416
+  }
+}

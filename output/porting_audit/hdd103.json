@@ -1,0 +1,62 @@
+{
+  "files": {
+    "btldata/script/tutorial/t0001.e": {
+      "old": "d4b444c248533cad8f5d94ffcbe9e93846e9e4e89540cbc544d34756036a8076",
+      "new": "562ad19aaeb923e7d9153e0bf36bd8b41a6468c5618401a5a3f4dfb46c617a9e",
+      "bytes": 1861230,
+      "decoded": 2090612,
+      "spare": 229382
+    },
+    "cfdata/adt42.e": {
+      "old": "f757c9e1bdf02096bc5ede6b4fba35f6a77441a05a64855ae076e16346fbfff5",
+      "new": "81b128aa1e61d00efd7ef6d564d5bb2dded80f035e57e700ed616fb7e39b14c4",
+      "bytes": 4042538,
+      "decoded": 6309244,
+      "spare": 2266706
+    },
+    "cfdata/agg01.e": {
+      "old": "b7598714f44b7eb7810ed953d286eae8d70ca422bea8046221831e851afb972e",
+      "new": "7b24a1b4460aa0d00de79b86a3b11cfc56fd499d1fc5f4305e5576cade6bd424",
+      "bytes": 13104729,
+      "decoded": 19512952,
+      "spare": 6408223
+    },
+    "cfdata/lnt07.e": {
+      "old": "3addfcaa5ecbb02b61540856dc8d7045c9e95a101d9b481d90b34f9046c43fc5",
+      "new": "bf511220b023e5f634cc2bc81eb6ff275711d3d0e2ee00634d1a7015d58130fd",
+      "bytes": 2870661,
+      "decoded": 5140300,
+      "spare": 2269639
+    },
+    "cfdata/nis01.e": {
+      "old": "d2034872f29da935a07ba83162f5bcc4a41b08f125b3b0436242d0d126802a78",
+      "new": "ea1e60df22271e978e7560998f31daf69795736016f6bc0c235103e211afe683",
+      "bytes": 3814346,
+      "decoded": 5728432,
+      "spare": 1914086
+    },
+    "cfdata/xlp01.e": {
+      "old": "bab9a2770fdbf6b95cf2d1d521b6f6839936753bb59908e727e5a538310ae75a",
+      "new": "e6b2c7b4e07c14cf43186d016ac8231144710ab75d5b68f6508506098b075b16",
+      "bytes": 3936374,
+      "decoded": 5727012,
+      "spare": 1790638
+    },
+    "cfdata/zzz01.e": {
+      "old": "1850eca050ab4f188668e38332ddb017e69463ad30d58232d9b8f83a7113cc34",
+      "new": "8bb161010c8669a2ba081b44d512de1b6f3fbc0a010b46a47e5048c6e2b058aa",
+      "bytes": 8145226,
+      "decoded": 12385792,
+      "spare": 4240566
+    },
+    "default.xex": {
+      "old": "71a0bcb411e8654d7932a20ebb4e323e7e11ffdc29699c8ced73c68c2dde08d9",
+      "new": "a765536046ccea538805d57a4e7e2e100c20c1e51a932db0e3fdcc8e59bae9d8",
+      "bytes": 3842048
+    }
+  },
+  "archives": {
+    "TrustyBell-HDD-v1.0.2-to-v1.0.3.zip": "e96febe1facadc979e8bc095fa590582f218248f7b8599b4fc3129c8a71282ff",
+    "TrustyBell-Rollback-v1.0.3-to-v1.0.2.zip": "c7bf2485b7ecd28b3f569cd5316348f30c18645a77602645a99a1da5cc37d612"
+  }
+}

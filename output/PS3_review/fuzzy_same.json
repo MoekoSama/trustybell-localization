@@ -1,0 +1,452 @@
+[
+ {
+  "stable_id": "cfdata/agg01.e#text:1/JPN/60",
+  "jp": "<g>↑　洞穴前<w>",
+  "zh": "<g>↑　洞穴前<w>"
+ },
+ {
+  "stable_id": "cfdata/ara07.e#text:1/JPN/1",
+  "jp": "宝珠",
+  "zh": "宝珠"
+ },
+ {
+  "stable_id": "cfdata/ara07.e#text:1/JPN/2",
+  "jp": "神官",
+  "zh": "神官"
+ },
+ {
+  "stable_id": "cfdata/bel02.e#text:1/JPN/5",
+  "jp": "<g>←　登山道<w>",
+  "zh": "<g>←　登山道<w>"
+ },
+ {
+  "stable_id": "cfdata/bqf01.e#text:1/JPN/0",
+  "jp": "甲板",
+  "zh": "甲板"
+ },
+ {
+  "stable_id": "cfdata/bqj15.e#text:1/JPN/0",
+  "jp": "研究室",
+  "zh": "研究室"
+ },
+ {
+  "stable_id": "cfdata/bqj15.e#text:1/JPN/1",
+  "jp": "勾玉",
+  "zh": "勾玉"
+ },
+ {
+  "stable_id": "cfdata/bqm02.e#text:1/JPN/4",
+  "jp": "神父",
+  "zh": "神父"
+ },
+ {
+  "stable_id": "cfdata/cnt42.e#text:1/JPN/4",
+  "jp": "旅人",
+  "zh": "旅人"
+ },
+ {
+  "stable_id": "cfdata/nis04.e#text:0/JPN/0",
+  "jp": "巨塔入口",
+  "zh": "巨塔入口"
+ },
+ {
+  "stable_id": "cfdata/rtd46.e#text:1/JPN/3",
+  "jp": "神父",
+  "zh": "神父"
+ },
+ {
+  "stable_id": "cfdata/uns01.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns02.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns03.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns04.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns05.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns06.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns07.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns08.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns09.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns10.e#text:1/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns11.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns12.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns13.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns14.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns15.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns16.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns17.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns18.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns19.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns20.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns21.e#text:0/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns22.e#text:2/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/uns23.e#text:2/JPN/17",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/wbk03.e#text:1/JPN/4",
+  "jp": "和毒石",
+  "zh": "和毒石"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:0/JPN/14",
+  "jp": "第%d章",
+  "zh": "第%d章"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/297",
+  "jp": "<g>↑　洞穴前<w>",
+  "zh": "<g>↑　洞穴前<w>"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/449",
+  "jp": "宝珠",
+  "zh": "宝珠"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/450",
+  "jp": "神官",
+  "zh": "神官"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/515",
+  "jp": "<g>←　登山道<w>",
+  "zh": "<g>←　登山道<w>"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/551",
+  "jp": "甲板",
+  "zh": "甲板"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/839",
+  "jp": "研究室",
+  "zh": "研究室"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/840",
+  "jp": "勾玉",
+  "zh": "勾玉"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1158",
+  "jp": "神父",
+  "zh": "神父"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1861",
+  "jp": "旅人",
+  "zh": "旅人"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2950",
+  "jp": "巨塔入口",
+  "zh": "巨塔入口"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3225",
+  "jp": "少年02",
+  "zh": "少年02"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3331",
+  "jp": "神父",
+  "zh": "神父"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4074",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4182",
+  "jp": "和毒石",
+  "zh": "和毒石"
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4322",
+  "jp": "第%d章",
+  "zh": "第%d章"
+ },
+ {
+  "stable_id": "cfdata/e1140.e#text:0/JPN/12",
+  "jp": "<d48><v12><u><g>死灯花？<w2000>",
+  "zh": "<d48><v12><u><g>死灯花？<w2000>"
+ },
+ {
+  "stable_id": "cfdata/e1141.e#text:0/JPN/12",
+  "jp": "<d48><v12><u><g>死灯花？<w2000>",
+  "zh": "<d48><v12><u><g>死灯花？<w2000>"
+ },
+ {
+  "stable_id": "cfdata/e2010_010.e#text:0/JPN/0",
+  "jp": "<d48><u><f1><g>「革命」<f0><w750>",
+  "zh": "<d48><u><f1><g>「革命」<f0><w750>"
+ },
+ {
+  "stable_id": "cfdata/e4150.e#text:0/JPN/2",
+  "jp": "<d48><v2><u><g>宝石？<w1750>",
+  "zh": "<d48><v2><u><g>宝石？<w1750>"
+ },
+ {
+  "stable_id": "cfdata/e7090.e#text:0/JPN/0",
+  "jp": "<d48><u><f1><g>「英雄」<f0><w750>",
+  "zh": "<d48><u><f1><g>「英雄」<f0><w750>"
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/79",
+  "jp": "武器",
+  "zh": "武器"
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/108",
+  "jp": "５秒",
+  "zh": "５秒"
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/109",
+  "jp": "４秒",
+  "zh": "４秒"
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/110",
+  "jp": "３秒",
+  "zh": "３秒"
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/111",
+  "jp": "１秒",
+  "zh": "１秒"
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/117",
+  "jp": "不可",
+  "zh": "不可"
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/120",
+  "jp": "通常",
+  "zh": "通常"
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/121",
+  "jp": "１．５倍",
+  "zh": "１．５倍"
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/131",
+  "jp": "演奏",
+  "zh": "演奏"
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/162",
+  "jp": "演奏",
+  "zh": "演奏"
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/163",
+  "jp": "停止",
+  "zh": "停止"
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/171",
+  "jp": "演奏",
+  "zh": "演奏"
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/174",
+  "jp": "防具",
+  "zh": "防具"
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/205",
+  "jp": "字幕",
+  "zh": "字幕"
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/1",
+  "jp": "<g>革命",
+  "zh": "<g>革命"
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/91",
+  "jp": "哭雷爪",
+  "zh": "哭雷爪"
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/103",
+  "jp": "牙尖峰",
+  "zh": "牙尖峰"
+ },
+ {
+  "stable_id": "eboot.elf#text:9/JPN/1",
+  "jp": "防御",
+  "zh": "防御"
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/419",
+  "jp": "突破",
+  "zh": "突破"
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/423",
+  "jp": "招天赤零",
+  "zh": "招天赤零"
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/429",
+  "jp": "招天白零",
+  "zh": "招天白零"
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/437",
+  "jp": "打地",
+  "zh": "打地"
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/461",
+  "jp": "赤炎双屠",
+  "zh": "赤炎双屠"
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/467",
+  "jp": "紫炎双屠",
+  "zh": "紫炎双屠"
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/788",
+  "jp": "踏鞴",
+  "zh": "踏鞴"
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/790",
+  "jp": "地踏鞴",
+  "zh": "地踏鞴"
+ },
+ {
+  "stable_id": "eboot.elf#text:14/JPN/2",
+  "jp": "太刀",
+  "zh": "太刀"
+ },
+ {
+  "stable_id": "eboot.elf#text:14/JPN/20",
+  "jp": "七支刀",
+  "zh": "七支刀"
+ },
+ {
+  "stable_id": "eboot.elf#text:14/JPN/111",
+  "jp": "角珠",
+  "zh": "角珠"
+ },
+ {
+  "stable_id": "eboot.elf#text:14/JPN/278",
+  "jp": "勾玉",
+  "zh": "勾玉"
+ },
+ {
+  "stable_id": "eboot.elf#text:14/JPN/320",
+  "jp": "宝珠",
+  "zh": "宝珠"
+ },
+ {
+  "stable_id": "eboot.elf#text:14/JPN/400",
+  "jp": "和毒石",
+  "zh": "和毒石"
+ },
+ {
+  "stable_id": "eboot.elf#text:19/JPN/2",
+  "jp": "第二章　革命",
+  "zh": "第二章　革命"
+ },
+ {
+  "stable_id": "eboot.elf#text:19/JPN/7",
+  "jp": "第七章　英雄",
+  "zh": "第七章　英雄"
+ }
+]

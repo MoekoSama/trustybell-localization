@@ -1,0 +1,231 @@
+{
+  "files": {
+    "btldata/script/tutorial/t0001.e": {
+      "old": "562ad19aaeb923e7d9153e0bf36bd8b41a6468c5618401a5a3f4dfb46c617a9e",
+      "new": "6f8432dd8b6bb64ab4e6bb8ec719f018c4df8b1c47f1f7fc6515d5682a0088b7",
+      "bytes": 1861073,
+      "margin": 229539
+    },
+    "btldata/script/tutorial/t0002.e": {
+      "old": "1cfcf7a738d04ebb0f7b18e1759aa597d74c97af016659b6acc4ddb9104b671a",
+      "new": "d1f728107a0d1a0fc5e8f35be79fe1d94ff181fdb678c698593dc9a53f587230",
+      "bytes": 1149154,
+      "margin": 196374
+    },
+    "btldata/script/tutorial/t0003.e": {
+      "old": "34a072f5d6a6b199f26e8552cfd7d27f6e23f8888d51a969c29be8619373b2f7",
+      "new": "fde993c7abaef4668d9fed73bf30d82a08d1c177dd03b002321bf91c2777633a",
+      "bytes": 1977167,
+      "margin": 288501
+    },
+    "cfdata/adt42.e": {
+      "old": "81b128aa1e61d00efd7ef6d564d5bb2dded80f035e57e700ed616fb7e39b14c4",
+      "new": "81cfcd9c7b29b234cf5fc8d68bc0fb8a0da910f5f3d27be7ad2305dd457e333b",
+      "bytes": 4042533,
+      "margin": 2266711
+    },
+    "cfdata/adt44.e": {
+      "old": "43058b17484f2d13869f48bb3e1c305690eb8d70ebc5c6981cd0c997ffc6072d",
+      "new": "0651d9a66b348dc75bf1d7e1a783aced3e05baf686695f65cc53f399117c1d84",
+      "bytes": 3662127,
+      "margin": 2324369
+    },
+    "cfdata/bqj05.e": {
+      "old": "2043cb1c7f249e96b029d8e65dee924e953f15aab18aba20518dab013ec43da4",
+      "new": "6c5533b56b1d9269c6f5faee40698517dc11eeb06808f66ec2be7961a0d06f9b",
+      "bytes": 1971179,
+      "margin": 1383753
+    },
+    "cfdata/bqj10.e": {
+      "old": "4164bc6fe9f08f75e4a6cd76c5743bdaf752099ba43f4a6bcfec9e578c570baa",
+      "new": "21b438d43f092d7f37a752121a65fefe1ca6c843df60049589c81d34a620bd7c",
+      "bytes": 2750741,
+      "margin": 2171439
+    },
+    "cfdata/bqj15.e": {
+      "old": "5038c537f8c97fa0ecb39968b4d1abef454cccf6c61101c70df77b98de1235b9",
+      "new": "d8f6c81ec61cc2b9df83d8940e468410a63f6f4e55f866d5ca95c2f47ccd0bbb",
+      "bytes": 3066883,
+      "margin": 2218089
+    },
+    "cfdata/bqm02.e": {
+      "old": "37363357acea44c8d3d94d06c465de603736c7f2cef791670bf343c4559446e1",
+      "new": "7c67853b0175d5d3e2107ef09f010b0964f232d5de606e6aab13a072788ebcf3",
+      "bytes": 19467473,
+      "margin": 10258135
+    },
+    "cfdata/bqm03.e": {
+      "old": "cd480665459d57f962122ae2bcd46862ed80ed1a0feafcae7bed4dede2d2c4ec",
+      "new": "03ee4aa0c90c90e5fb2476eb5ac0e419a469031c759e0a72dbfc414d1e2cc7bb",
+      "bytes": 24456776,
+      "margin": 14077888
+    },
+    "cfdata/bqm42.e": {
+      "old": "7b04134494379213e73b697ab543be7b98b6ed571629a12074c04477fb5e7f24",
+      "new": "551193c651407bb6f5161a97eec07987d24f2727065601def455fd0f593fff10",
+      "bytes": 3018032,
+      "margin": 1907716
+    },
+    "cfdata/bqm45.e": {
+      "old": "d5a34527859c54527ec10ee68451e5935908f8b93bd41b72fd1ac7d2763c9cdf",
+      "new": "1a6835ecf7dce05f21e5170002de1c3227215c60078e7f56f2e76f6933e58d60",
+      "bytes": 12781178,
+      "margin": 7464282
+    },
+    "cfdata/e2140.e": {
+      "old": "006739c32e45c4ee63d3a132e499d3a3c0eb71686398320ab9e3dcd365dbf495",
+      "new": "b7f990645bb2f5e4817462757b1ff40fa80eabe008d3513f15e6e86cb4d69f92",
+      "bytes": 10086511,
+      "margin": 2836377
+    },
+    "cfdata/e8020.e": {
+      "old": "816c3f6f1e391b21f38ce5667a1bb00fcf62adfb154695034bc432c5c0a8bdd2",
+      "new": "1f5981456fd5268dfc4bc7dce5081a8d10284ba8b2fd1a1231a1c4d7fd43df9f",
+      "bytes": 26601249,
+      "margin": 5582727
+    },
+    "cfdata/elg02.e": {
+      "old": "62857ee70f1472ee71d503b9bbe8ed17900b1f27c41f525e4fa2b28c50f6bc0f",
+      "new": "bea839bd74243c2ba1ab47d2c26b72ed8b8fb2de323e6aaa9f8091301405faeb",
+      "bytes": 3006974,
+      "margin": 2481954
+    },
+    "cfdata/ftm03.e": {
+      "old": "91fb6490720c5d45e822a9ff9f28821faa1373febb5777dc1a8f5574d3c380d7",
+      "new": "9fb390724045a6b9639e2ac027e899963710ca0f61cf2eb3807b7228b02b7261",
+      "bytes": 8298710,
+      "margin": 5023986
+    },
+    "cfdata/ftm06.e": {
+      "old": "d0918942678c408002256b9f7a6752a6f713e4778d7eacbda376cccdaa471c12",
+      "new": "2c0eabafe09036e0bf3d9229fd8c4d60bee00137740e7bdfb3f521765bdb839d",
+      "bytes": 9621916,
+      "margin": 5682308
+    },
+    "cfdata/ftm42.e": {
+      "old": "beda73d6870983cee96f601ef2cd16e7ee9ab70546aeec474de7393ddb2945cd",
+      "new": "e827702a1b0d2bc870c4ae218f8327f8823e14af5c8580896c2ecb047dbe60ba",
+      "bytes": 5566843,
+      "margin": 3573525
+    },
+    "cfdata/ftm45.e": {
+      "old": "b143a2b85449355ecc11d32c8af2e7dab455625db53ef2fb2959d7bf6c272758",
+      "new": "663676503406befacf513a857da689604241d60f3342df4a67805568dc87a2d8",
+      "bytes": 14869850,
+      "margin": 8336710
+    },
+    "cfdata/lnt01.e": {
+      "old": "82fe9feab13f91f5e7e66b8cabf649c8590377016c777cf60c36aadab51a1837",
+      "new": "fdf3233f6552381b7fc8cc86d52c641348f9146ed1adaa0f9310b4b9df83b4e3",
+      "bytes": 5079913,
+      "margin": 3574183
+    },
+    "cfdata/lnt02.e": {
+      "old": "dd66a8e72acbcea8f537def13d0746da97099a2dc4c595c25c3c792095f87a4b",
+      "new": "86d91385875d98206a942c5c2bc709c74138db1ad08edacad160f767fc6f8060",
+      "bytes": 5295724,
+      "margin": 4131268
+    },
+    "cfdata/lnt03.e": {
+      "old": "e145bc40381b638e1271bc586dea196371f34117eff2707ee0bcb9986bed112b",
+      "new": "1679788ccd27e9edf9062776084c5e92005b8d3c3cf1273cffb623f5d07041af",
+      "bytes": 5404173,
+      "margin": 4149391
+    },
+    "cfdata/lnt04.e": {
+      "old": "d660a484d23c8149f60eb040fb89337e36f5801787107087a8c4ea7b06fce0f3",
+      "new": "48c17e12f03284a09720f4a0783ce2c11b929bcb58c29166dad9a7127914cbf9",
+      "bytes": 5063690,
+      "margin": 3792694
+    },
+    "cfdata/lnt05.e": {
+      "old": "42d8b750c256ce690d3cf5487d2994f7e2b37c352186bf0709cc4f8e49c78c10",
+      "new": "660bad8f33cc403e17924b1b3cfb1ed19706155328667618a297e3b2ebe8f524",
+      "bytes": 4966428,
+      "margin": 3811796
+    },
+    "cfdata/lnt06.e": {
+      "old": "70dbcbb513431f8504a6eb1e6892718635aa8754cce1ce1ea9a7b7aa4a6599d6",
+      "new": "41c8bee4087a5773ef31f5cbb00094039c01f9d1229c7cb0d16045d6cd0e6639",
+      "bytes": 3121863,
+      "margin": 2419193
+    },
+    "cfdata/lnt07.e": {
+      "old": "bf511220b023e5f634cc2bc81eb6ff275711d3d0e2ee00634d1a7015d58130fd",
+      "new": "ec22c5c76c9d526bd3c2d09d31a8fb43ebc43f7e67a2ef12dc82b22b8d34c13c",
+      "bytes": 2870637,
+      "margin": 2269663
+    },
+    "cfdata/rtd01.e": {
+      "old": "c675efebce19bfafd9df47ffdad56fff8837de97cb18e0ca06861d177155338c",
+      "new": "21d049d9a4eed19a3d919154a95990a2f8abdf881c5caaab69e8395be7bdc859",
+      "bytes": 26527022,
+      "margin": 14768694
+    },
+    "cfdata/rtd03.e": {
+      "old": "c864de8ee6e078884cf752d2181fb81899caf18bb7072b01b52c23a385a2340c",
+      "new": "e0dbc7f5717c5b81b3f14756048b279ac8b6341ea9f0091587190f2f9c376584",
+      "bytes": 2221614,
+      "margin": 1318778
+    },
+    "cfdata/rty04.e": {
+      "old": "2345283e47ab74271ad6f95a7ea8684006846e16ede1163cadac1a1f36654261",
+      "new": "35d39a1401ce1f74902bac74d7893b3188899c806ea2f166cea330278f389f79",
+      "bytes": 6440585,
+      "margin": 3721899
+    },
+    "cfdata/svh02.e": {
+      "old": "eccd225bc3ddbe460f140662a71500fb14f9a2a001d951683c651dacf084bba7",
+      "new": "8e8177e34664def112b1fcbd058d56ee338beabf13d6b3026fa623681879b0ca",
+      "bytes": 11063082,
+      "margin": 5671390
+    },
+    "cfdata/svh40.e": {
+      "old": "90ed860f29368ed907f0073b50cc5c9da010c49ae6a5095eb4f8cb4b2f6079cf",
+      "new": "2a1d0d1c9590e03f7ddd2ddae7a999d37642bba80d534451cf364c41cfe9a45e",
+      "bytes": 1449450,
+      "margin": 1438122
+    },
+    "cfdata/tnt02.e": {
+      "old": "f1e419927f87d8bd9a4ae6160915d266098145849c8696c21c919ad4c55bb5b7",
+      "new": "2dfc5c2af59cca43d93a1056d117d7b44c89122a6466dcd9899a6eec0ed23c48",
+      "bytes": 9111595,
+      "margin": 5166681
+    },
+    "cfdata/tnt04.e": {
+      "old": "2115429d9f16fa8533a3783b452129a2680606168bb3d43cd6d51fd29051569e",
+      "new": "4006ae441a89156dc5c5d1cec97acd93c68cb51655676a2b03f667f5a0a657a9",
+      "bytes": 14417123,
+      "margin": 6999593
+    },
+    "cfdata/tnt40.e": {
+      "old": "782aa5a8a3d920a57b70ff000e5ed0ed516ea95564e9092a8af78fe95fdb6ba8",
+      "new": "767aa04416a1e6dfd440ba7482edc8ad7ac7eb5bd85b84e5670c92a997835018",
+      "bytes": 3362406,
+      "margin": 2372662
+    },
+    "cfdata/tnt41.e": {
+      "old": "bbffc79a04e8b1c0a79ce76cb4f0129fc72f825a7ef5669c5bb89c3971781a66",
+      "new": "4413dd8f348335d16462721b48c27194797e5c8031e5ce97f1605e4904192a05",
+      "bytes": 2146810,
+      "margin": 1467010
+    },
+    "cfdata/zzz01.e": {
+      "old": "8bb161010c8669a2ba081b44d512de1b6f3fbc0a010b46a47e5048c6e2b058aa",
+      "new": "e4f7cb79bb6153418576d58311051202196a5d54a8406cbb70e6afa3b52cb57c",
+      "bytes": 8146466,
+      "margin": 4239326
+    },
+    "default.xex": {
+      "old": "a765536046ccea538805d57a4e7e2e100c20c1e51a932db0e3fdcc8e59bae9d8",
+      "new": "33c5353590b35526d978351e58339d504313a33266d43b74ecdb8fa2dbb4d93e",
+      "bytes": 3842048
+    }
+  },
+  "archives": {
+    "TrustyBell-HDD-v1.0.3-to-v1.0.4.zip": "a7663e63c9001e8716d4dca2358d0a79f530dc398671a7181f339dd64253ad56",
+    "TrustyBell-Rollback-v1.0.4-to-v1.0.3.zip": "f3979620bcdea55385d56d9ea840eeb99cf61be9d43c653ab9491f1b0fec491f",
+    "TrustyBell-Diagnostic-JP-Tutorial1.zip": "ca5a7e198c9d614b23ea3f0528900aa293052972ed5f5dafe00a7181aadeb66a"
+  },
+  "assets_scanned": 1107
+}

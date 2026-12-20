@@ -1,0 +1,5362 @@
+[
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/20",
+  "jp": "[わらしべクエスト12]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/237",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/278",
+  "jp": "[わらしべ20 シーン3 発生]　※メッセージではないです",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/279",
+  "jp": "[わらしべ20 シーン4 発生]　※メッセージではないです",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/347",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/395",
+  "jp": "[わらしべ05 発生]　※メッセージではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/452",
+  "jp": "[わらしべ21 宝玉取得イベント]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/496",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/524",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/773",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/847",
+  "jp": "[CFEV0017シーン１発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/851",
+  "jp": "[CFEV0020_03 クエスト発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/854",
+  "jp": "[cfev0020_03 魔道書持ってきた]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/857",
+  "jp": "[わらしべ20 シーン2 発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/859",
+  "jp": "[わらしべ20 シーン5 発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/860",
+  "jp": "[わらしべ20 シーン6 発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/862",
+  "jp": "[CFEV0017シーン3発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1068",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1094",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1237",
+  "jp": "[わらしべ21 神父イベント]　※メッセージではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1249",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1404",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1498",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1534",
+  "jp": "[CFEV0018 シーン2 実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1536",
+  "jp": "[CFEV0018 シーン4 実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1541",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1652",
+  "jp": "[デフォルトメッセージ01]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1653",
+  "jp": "[デフォルトメッセージ02]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1654",
+  "jp": "[デフォルトメッセージ03]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1778",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1808",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1844",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1862",
+  "jp": "[わらしべクエスト10]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2003",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2004",
+  "jp": "[CFEV0048実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2073",
+  "jp": "[わらしべ17実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2090",
+  "jp": "[ギミック起動]　※メッセージではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2096",
+  "jp": "[ギミック起動]　※メッセージではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2098",
+  "jp": "ダミー",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2100",
+  "jp": "ダミー",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2160",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2196",
+  "jp": "[ミニイベント実行]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2282",
+  "jp": "[わらしべ08 発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2285",
+  "jp": "[CFEV0018 シーン1 発生]　※メッセージではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2290",
+  "jp": "[２回目以降の会話(獲得最高ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2413",
+  "jp": "わらしべ08 発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2419",
+  "jp": "[CFEV0018 シーン1 発生]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2420",
+  "jp": "[CFEV0018 シーン3 実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2431",
+  "jp": "[２回目以降の会話(獲得最高ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2505",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2549",
+  "jp": "[お金入手処理]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2611",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2635",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2665",
+  "jp": "[岩戸を開くスイッチのイベント]　※メッセージではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2682",
+  "jp": "[わらしべ20　シーン7 実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2685",
+  "jp": "[わらしべ20 シーン1 実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2718",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2794",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2846",
+  "jp": "[火を取る]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2878",
+  "jp": "ダミー",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2882",
+  "jp": "[燭台処理]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2883",
+  "jp": "[青火をとる]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2886",
+  "jp": "[火を取る処理]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2889",
+  "jp": "ダミー",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2890",
+  "jp": "[赤火をとる]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2922",
+  "jp": "[CFEV0044]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2924",
+  "jp": "[CFEV0047]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2945",
+  "jp": "[CFEV0031 実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2962",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3013",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3093",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3252",
+  "jp": "[わらしべクエスト14関連イベント]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3290",
+  "jp": "[わらしべ13 かぜ薬取得イベント]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3346",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3407",
+  "jp": "[鉄格子が開かないイベント]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3408",
+  "jp": "[鉄格子をあけるイベント]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3444",
+  "jp": "[わらしべ14 終了イベント]　※メッセージではないです",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3522",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3542",
+  "jp": "[紙を取る]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3597",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3686",
+  "jp": "[CfEv0001実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3773",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3824",
+  "jp": "[CFEV00402回目実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3880",
+  "jp": "[わらしべ18 発生]　※メッセージではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3901",
+  "jp": "[CFEV0003発生]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4113",
+  "jp": "[海賊クエスト01]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4137",
+  "jp": "[２回目以降のメッセージ]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4186",
+  "jp": "[わらしべクエスト11 発生]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4208",
+  "jp": "[CfEv0038_01 実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4209",
+  "jp": "[CfEv0038_01 クリア後]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4210",
+  "jp": "[CfEv0038_01 リセット処理]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4244",
+  "jp": "[CfEv0038_02 開始]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4245",
+  "jp": "[CfEv0038_02 クリア後]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4246",
+  "jp": "[CfEv0038_02 リセット]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4269",
+  "jp": "[CfEv0038_03 開始]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4270",
+  "jp": "[CfEv0038_03 クリア後]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4271",
+  "jp": "[CfEv0038_03 リセット]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4298",
+  "jp": "[わらしべ22実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:2/JPN/1",
+  "jp": "第１章",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:2/JPN/2",
+  "jp": "第２章",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:2/JPN/3",
+  "jp": "第３章",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:2/JPN/4",
+  "jp": "第４章",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:2/JPN/5",
+  "jp": "第５章",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:2/JPN/6",
+  "jp": "第６章",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:2/JPN/7",
+  "jp": "第７章",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:3/JPN/0",
+  "jp": "ショパンの部屋",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:3/JPN/2",
+  "jp": "テヌートの獣道",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:3/JPN/4",
+  "jp": "リタルダント用水路",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:3/JPN/5",
+  "jp": "鏡天花の森",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:3/JPN/7",
+  "jp": "アゴゴの森 南部",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:3/JPN/8",
+  "jp": "アゴゴの森 北部",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:4/JPN/0",
+  "jp": "サビ平原",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:4/JPN/2",
+  "jp": "フェルマータの砦",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:4/JPN/3",
+  "jp": "リバーブ湖畔の家",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:4/JPN/4",
+  "jp": "ハノンの丘",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:4/JPN/6",
+  "jp": "絶壁グリッサンド",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:4/JPN/7",
+  "jp": "フォルテ城内",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:5/JPN/0",
+  "jp": "アダージョ湿原",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:5/JPN/2",
+  "jp": "ウッドブロックの林",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:5/JPN/4",
+  "jp": "レント墓地",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:6/JPN/1",
+  "jp": "海賊船",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:6/JPN/2",
+  "jp": "バロック城内",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:6/JPN/3",
+  "jp": "バロック城下町",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:6/JPN/4",
+  "jp": "王家の鏡ラメント★",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:6/JPN/5",
+  "jp": "シャープ大雪山",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:6/JPN/6",
+  "jp": "ワウ溶岩洞",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:7/JPN/0",
+  "jp": "雨の夜の森",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:7/JPN/1",
+  "jp": "リタルダント教会の地下",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:7/JPN/2",
+  "jp": "ボタン雪の森チェレスタ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:7/JPN/3",
+  "jp": "氷の神殿アリア",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:8/JPN/0",
+  "jp": "サブイ様教団★",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:8/JPN/1",
+  "jp": "トゥコーダ遺跡",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:8/JPN/3",
+  "jp": "ロック山",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:9/JPN/0",
+  "jp": "月の町エレジー",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:9/JPN/1",
+  "jp": "光る鍵盤の塔シロフォン",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:9/JPN/2",
+  "jp": "無限砂丘ノイズ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:9/JPN/3",
+  "jp": "砂の巨塔ダブルリード",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:9/JPN/4",
+  "jp": "不思議空間ユニゾン",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:9/JPN/5",
+  "jp": "イベントマップ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:10/JPN/0",
+  "jp": "E0005 ☆また　新たな旅のはじまり",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:10/JPN/1",
+  "jp": "E0010 奈落の亀裂へ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:10/JPN/2",
+  "jp": "E0020 テヌート村のカット",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:10/JPN/3",
+  "jp": "E0030 どうして海には波はあるの？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:10/JPN/4",
+  "jp": "E0040 死の直前に",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/0",
+  "jp": "E1000 第一章「雨だれ」",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/1",
+  "jp": "E1005 おうちに帰らなきゃ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/2",
+  "jp": "E1010 どうして誰も…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/3",
+  "jp": "E1020 花封薬はいかがですか？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/4",
+  "jp": "E1030 魔法を使ったのね？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/5",
+  "jp": "E1040 逃げろ！ビート！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/6",
+  "jp": "E1050 こいつらパンを狙ってるぜ●",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/7",
+  "jp": "E1055 なんでこんなに高いんだろう？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/8",
+  "jp": "E1060 行かせるのはやめにしましょう",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/9",
+  "jp": "E1070 今日は居なかったな",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/10",
+  "jp": "E1080 オープニング",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/11",
+  "jp": "E1090 星でも見てこよう",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/12",
+  "jp": "E1100 ロゴ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/13",
+  "jp": "E1110 フレデリックが見ているのは",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/14",
+  "jp": "E1120 あなたに見せたいもの",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/15",
+  "jp": "E1130 ●夜になると、この辺りも危険ですね",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/16",
+  "jp": "E1140 見せたかったのは…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/17",
+  "jp": "E1150 リタルダントを出るのは初めて",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/18",
+  "jp": "E1160 ネズミとは大違いだぞ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/19",
+  "jp": "E1170 ●急がないと、これは一雨来るぞ★",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/20",
+  "jp": "E1180 天からの恵み",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/21",
+  "jp": "E1190 ついに雷まで…●（フーガ負け）",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/22",
+  "jp": "E1195 ストレス発散ができました",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/23",
+  "jp": "E1200 今夜が山かと存じます",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/24",
+  "jp": "E1210 雨もおさまったね",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/25",
+  "jp": "E1220 今ごろ家を見つけたって…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/26",
+  "jp": "E1230 ポルカ姉ちゃん！●",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/27",
+  "jp": "E1235 怪我はなかったか？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/28",
+  "jp": "E1240 伯爵様に謁見してくる！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/29",
+  "jp": "E1250 聞いてるのか？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/30",
+  "jp": "E1260 ずいぶん長いなぁ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/31",
+  "jp": "E1270 鏡天花になれると思うから",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:11/JPN/32",
+  "jp": "E1280 私も一緒に連れて行ってください！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/0",
+  "jp": "E2000 第二章「革命」",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/1",
+  "jp": "E2010 何ができるというのだ！？★",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/2",
+  "jp": "E2020 バックがいるのだよ。",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/3",
+  "jp": "E2030 うちのヤギには…●",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/4",
+  "jp": "E2035 すまなかったな",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/5",
+  "jp": "E2040 あたしはビオラ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/6",
+  "jp": "E2050 大きな橋ね",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/7",
+  "jp": "E2060 フーガさん何か情報は？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/8",
+  "jp": "E2070 最適な住処ってわけ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/9",
+  "jp": "E2080 ●砦とは名ばかり",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/10",
+  "jp": "E2090 今回の作戦",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/11",
+  "jp": "E2100 岩の隙間から…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/12",
+  "jp": "E2102 フォルテ城下町",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/13",
+  "jp": "E2103 どこ行っちゃったのかしら？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/14",
+  "jp": "E2104 何か落ちている",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/15",
+  "jp": "E2107 フィル救出",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/16",
+  "jp": "E2108 さっきは助かったよ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/17",
+  "jp": "E2110 御一行様の到着だな●",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/18",
+  "jp": "E2115 少しあまく見すぎたか…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/19",
+  "jp": "E2120 コムスメとはなんだべ！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/20",
+  "jp": "E2130 ダントツで高いだべ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/21",
+  "jp": "E2140 鉢合わせ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/22",
+  "jp": "E2150 頼むだべ。このままじゃ…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/23",
+  "jp": "E2160 作戦完了",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/24",
+  "jp": "E2170 最期のチャンスだよ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/25",
+  "jp": "E2180 何で旅をしてるんだ？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/26",
+  "jp": "E2190 自分と向き合う旅",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/27",
+  "jp": "E2200 言いたくないなら…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/28",
+  "jp": "E2210 お喋り好きで助かったよ●",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/29",
+  "jp": "E2220 橋が落ちる！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:12/JPN/30",
+  "jp": "E2230 ★川に流される！！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/0",
+  "jp": "E3000 第三章「幻想即興曲」",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/1",
+  "jp": "E3010 あれからもう四日目か…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/2",
+  "jp": "E3020 さすがに疲れたね",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/3",
+  "jp": "E3030 カバサ大橋が落ちました",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/4",
+  "jp": "E3040 間違えられたんじゃ…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/5",
+  "jp": "E3050 フォルテ城門、チューバ戦回想",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/6",
+  "jp": "E3060 スパイがいる…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/7",
+  "jp": "E3070 この林を抜ければアンダンテの町よ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/8",
+  "jp": "E3075 ●ウッドブロックボス",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/9",
+  "jp": "E3080 地下街か！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/10",
+  "jp": "E3090 ●ふう、なんとか勝てたな",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/11",
+  "jp": "E3110 3100 浮かない顔してるわ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/12",
+  "jp": "E3110 気のせいか…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/13",
+  "jp": "E3120 知ってたわよ…★",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/0",
+  "jp": "E4000 第四章「華麗なる大円舞曲」",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/1",
+  "jp": "E4010 こんなところにいたのか",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/2",
+  "jp": "E4020 助けて頂いて…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/3",
+  "jp": "E4030 気分転換に…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/4",
+  "jp": "E4040 まだ夢は覚めないんですか？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/5",
+  "jp": "E4050 こんなところでついてない！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/6",
+  "jp": "E4060 変な形の石だべ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/7",
+  "jp": "E4070 ●海賊の財宝ゲット",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/8",
+  "jp": "E4080 僕、何だかイヤなことを…★",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/9",
+  "jp": "E4090 踊りが上手",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/10",
+  "jp": "E4100 セレナーデと申します",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/11",
+  "jp": "E4101 ★この鏡はラメントと言ってね",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/12",
+  "jp": "E4102 ★ここは…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/13",
+  "jp": "E4103 ★鏡の精霊出現！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/14",
+  "jp": "E4104 ★メヌエット！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/15",
+  "jp": "E4105 ★元の世界に戻れただべ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/16",
+  "jp": "E4110 この山を越えて…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/17",
+  "jp": "E4120 ダントツでさぶいべ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/18",
+  "jp": "E4130 スパイから抜け出せぬ運命",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/19",
+  "jp": "E4140 懐かしい感じ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/20",
+  "jp": "E4150 心の中に宝石を持っているの",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/21",
+  "jp": "E4160 どうしたの、ポルカ姉ちゃん！？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/22",
+  "jp": "E4170 突然夏になった",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/23",
+  "jp": "E4180 ここはアゴゴ村だべ●",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/24",
+  "jp": "E4190 フーガ、抜かったね",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:14/JPN/25",
+  "jp": "E4200 鳩がいるの",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/0",
+  "jp": "E5000 第五章「夜想曲」",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/1",
+  "jp": "E5010 どうして死んじゃうのよ！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/2",
+  "jp": "E5020 遅せーぞ、ビート",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/3",
+  "jp": "E5030 ジルバがバロック城を見上げてる",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/4",
+  "jp": "E5040 クラベスさん可哀想…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/5",
+  "jp": "E5050 みんな集まってるよ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/6",
+  "jp": "E5060 よう、サルサ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/7",
+  "jp": "E5070 おばけだか何だか…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/8",
+  "jp": "E5080 何か落ちてるぞ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/9",
+  "jp": "E5090 マーチさんも一緒に…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/10",
+  "jp": "E5100 キーパーソンは…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/11",
+  "jp": "E5110 おばけの正体●",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/12",
+  "jp": "E5120 昔は夜景が綺麗だった★",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/13",
+  "jp": "E5130 飛び込んでみようかな",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/14",
+  "jp": "E5135 ☆ずいぶん仲良くなったのですね",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/15",
+  "jp": "E5140 またビリだ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/16",
+  "jp": "E5150 ヤツが動いてからじゃ遅いんだ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/17",
+  "jp": "E5160 おまじないとか信じるのか？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/18",
+  "jp": "E5170 まだやるの？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/19",
+  "jp": "E5180 結論を出すには…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/20",
+  "jp": "E5190 誰か入っていかなかった？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/21",
+  "jp": "E5200 あれ？行き止まりですね●",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:15/JPN/22",
+  "jp": "E5210 ジル…。",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/0",
+  "jp": "E6000 第六章「別れの曲」",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/1",
+  "jp": "E6010 答えは出ているはずだ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/2",
+  "jp": "E6011 ☆ポルカ大丈夫か？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/3",
+  "jp": "E6012 ☆母なるアゴゴ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/4",
+  "jp": "E6013 ☆すごいや本当に着いちゃったよ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/5",
+  "jp": "E6014 ☆ただのアゴゴに用はありませんよ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/6",
+  "jp": "E6015 ☆甘くみていたようですね",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/7",
+  "jp": "E6016 ☆ありがとうアレグレット",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/8",
+  "jp": "E6020 どこを探してもいない",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/9",
+  "jp": "E6030 本当に一緒に来るのか★",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/10",
+  "jp": "E6040 追いかけよう！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/11",
+  "jp": "E6050 神の木",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/12",
+  "jp": "E6060 気晴らしに遊んであげるよ！●",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/13",
+  "jp": "E6070 あとは、あのじじいか",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/14",
+  "jp": "E6052 ★なにやってるんだ？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:16/JPN/15",
+  "jp": "E6054 ★サブイ様ってなんだったんだ?",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:17/JPN/0",
+  "jp": "E7000 第七章「英雄」",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:17/JPN/1",
+  "jp": "E7010 な、なんだ、あの穴は！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:17/JPN/2",
+  "jp": "E7020 ここは！？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:17/JPN/3",
+  "jp": "E7040 ジル　どうかした？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:17/JPN/4",
+  "jp": "E7050 ちょっと　あんたたち",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:17/JPN/5",
+  "jp": "E7060 マーチ！　何やってるんだか？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:17/JPN/6",
+  "jp": "E7070 おいビート！　おいてくぞ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:17/JPN/7",
+  "jp": "E7080 みんな、準備はいいな！●",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:17/JPN/8",
+  "jp": "E7090 レガート戦の後",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:17/JPN/9",
+  "jp": "E7100 あれ？ショパンさん？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:18/JPN/0",
+  "jp": "E8000 最終章「鏡天花」",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:18/JPN/1",
+  "jp": "E8005 薄れ逝く意識の中で…●",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:18/JPN/2",
+  "jp": "E8010 来ないで",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:18/JPN/3",
+  "jp": "E8021 ☆エンドロール１　ビート",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:18/JPN/4",
+  "jp": "E8022 ☆エンドロール１　ショパン",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:18/JPN/5",
+  "jp": "E8023 ☆エンドロール１　通常",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:18/JPN/6",
+  "jp": "E8040 ショパン様ご臨終でございます",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:18/JPN/7",
+  "jp": "E8042 ☆フレデリック！　よく戻って…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:18/JPN/8",
+  "jp": "E8050 鏡天花と呼ぶことを！！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:18/JPN/9",
+  "jp": "E8060 エンドロール２",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:18/JPN/10",
+  "jp": "E8070 命のかたち",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/0",
+  "jp": "テヌートの獣道",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/1",
+  "jp": "リタルダント用水路",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/2",
+  "jp": "リタルダント用水路 ボス",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/3",
+  "jp": "鏡天花の森 夜",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/4",
+  "jp": "鏡天花の森 昼",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/5",
+  "jp": "アゴゴの森南部 曇り",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/6",
+  "jp": "アゴゴの森南部 晴れ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/7",
+  "jp": "アゴゴの森北部 雨",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/8",
+  "jp": "アゴゴの森北部 晴れ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/9",
+  "jp": "アゴゴ村、ほらあな前",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/10",
+  "jp": "サビ平原",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/12",
+  "jp": "フェルマータの砦",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/13",
+  "jp": "ハノンの丘",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/14",
+  "jp": "絶壁グリッサンド 夕方",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/15",
+  "jp": "絶壁グリッサンド 昼",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/18",
+  "jp": "アダージョ湿原",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/19",
+  "jp": "ウッドブロックの林",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/20",
+  "jp": "レント墓地",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/22",
+  "jp": "海賊船",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/23",
+  "jp": "シャープ大雪山",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/24",
+  "jp": "ワウ溶岩洞",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/25",
+  "jp": "教会地下 洞くつ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/26",
+  "jp": "教会地下 石部屋",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/27",
+  "jp": "ボタン雪の森チェレスタ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/28",
+  "jp": "氷の神殿アリア",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/29",
+  "jp": "トゥコーダ遺跡",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/30",
+  "jp": "ロック山",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/31",
+  "jp": "ロック山 ボス",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/32",
+  "jp": "光る鍵盤の塔シロフォン",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/33",
+  "jp": "夢幻砂丘ノイズ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/34",
+  "jp": "砂の巨塔ダブルリード",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/35",
+  "jp": "テヌート村花畑、荒廃",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/36",
+  "jp": "★ラメント　ブロックＡ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/37",
+  "jp": "★ラメント　ブロックＢ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/38",
+  "jp": "★ラメント　ブロックＣ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/39",
+  "jp": "★ラメント　ブロックＥ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/40",
+  "jp": "★ラメント　ブロックＤ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/41",
+  "jp": "★ラメント　ボス",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:19/JPN/42",
+  "jp": "★サブイ様教団",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/0",
+  "jp": "CFEV0001　花遊び",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/1",
+  "jp": "CFEV0002　ソルフェージュとショパン",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/2",
+  "jp": "CFEV0003　しりとり",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/3",
+  "jp": "CFEV0004　また盗みに来たか",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/4",
+  "jp": "CFEV0006　ヤギのミニクエスト",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/5",
+  "jp": "CFEV0007　ハノンの丘の人助け",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/6",
+  "jp": "CFEV0009A　鉱封薬の開発者",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/7",
+  "jp": "CFEV0009B　鉱封薬の実験体",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/8",
+  "jp": "CFEV0010　ファルセットの町案内",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/9",
+  "jp": "CFEV0011　シミーレの泉へ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/10",
+  "jp": "CFEV0012　急進派の密談",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/11",
+  "jp": "CFEV0013　痛み",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/12",
+  "jp": "CFEV0014　レント墓地の仕組み",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/13",
+  "jp": "CFEV0016　海賊船のボスと遭遇",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/14",
+  "jp": "CFEV0017A　魔法の仕組み1",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/15",
+  "jp": "CFEV0017B　魔法の仕組み2",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/16",
+  "jp": "CFEV0017C　魔法の仕組み3",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/17",
+  "jp": "CFEV0018A　ほっといてくれっ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/18",
+  "jp": "CFEV0018B　昔語りその１",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/19",
+  "jp": "CFEV0018C　これが魔法……",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/20",
+  "jp": "CFEV0018D　昔語りその２",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/21",
+  "jp": "CFEV0019A　遭難救出_帰ってこない",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/22",
+  "jp": "CFEV0019B　遭難救出_大雪山にて",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/23",
+  "jp": "CFEV0020_01　アリアに行こう",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/24",
+  "jp": "CFEV0020_02　鍵をもらおう",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/25",
+  "jp": "CFEV0020_03　魔道書",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/26",
+  "jp": "CFEV0020_03　魔道書(持っていた)",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/27",
+  "jp": "CFEV0020_03　魔道書(持ってきた)",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/28",
+  "jp": "CFEV0022　ジルバの過去",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/29",
+  "jp": "CFEV0024　ノイズのバリア解除",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/30",
+  "jp": "CFEV0025　ダブルリード中ボス撃破１",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/31",
+  "jp": "CFEV0026　ダブルリード中ボス撃破２",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/32",
+  "jp": "CFEV0025_26　dld07_砂の滝出現",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/33",
+  "jp": "CFEV0027　ダブルリード中ボス撃破３",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/34",
+  "jp": "CFEV0028　ダブルリード中ボス撃破４",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/35",
+  "jp": "CFEV0027_28　dld14_砂の滝出現",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/36",
+  "jp": "CFEV0029　ユニゾンにクラベスが",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/37",
+  "jp": "CFEV0030A　ただならぬ雰囲気",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/38",
+  "jp": "CFEV0030B　ユニゾンのボス撃破",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/39",
+  "jp": "CFEV0031　英雄の扉",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/40",
+  "jp": "CFEV0032　怪しい抜け穴",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/41",
+  "jp": "CFEV0033　アリアの扉を開ける",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/42",
+  "jp": "CFEV0034　砦が築かれた理由",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/43",
+  "jp": "CFEV0035　池に入るのを嫌がるクラベス",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/44",
+  "jp": "CFEV0036　ここからはさらに危険だ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/45",
+  "jp": "CFEV0037A　シロフォンギミック(1F)",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/46",
+  "jp": "CFEV0037B　シロフォンギミック(2F)",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/47",
+  "jp": "CFEV0037C　シロフォンギミック(3F)",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/48",
+  "jp": "CFEV0038　渡れない",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/49",
+  "jp": "CFEV0039　今はここまで",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/50",
+  "jp": "CFEV0040A　今までどこに",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/51",
+  "jp": "CFEV0040B　ソルフェージュとアレグ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/52",
+  "jp": "CFEV0041　ジルバの過去知る道具屋",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/53",
+  "jp": "CFEV0043　ロンド再び",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/54",
+  "jp": "CFEV0045　ユニゾンボス戦１",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/55",
+  "jp": "CFEV0046　ユニゾンボス戦２",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/56",
+  "jp": "CFEV0047　長老のつぶやき",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/57",
+  "jp": "CFEV0048　シスターの話",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/58",
+  "jp": "CFEV0049　★鏡の追憶１",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/59",
+  "jp": "CFEV0050　★鏡の追憶２",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/60",
+  "jp": "CFEV0051　★鏡の追憶３",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/61",
+  "jp": "CFEV0052　★鏡の追憶４",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/62",
+  "jp": "CFEV0053　★鏡の追憶５",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/63",
+  "jp": "CFEV0055　★サブイ様聖域解除",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/64",
+  "jp": "CFEV0056　★サブイ様教団入り口",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/65",
+  "jp": "CFEV0057　★メヌエット発見１Ａ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/66",
+  "jp": "CFEV0058　★メヌエット発見１Ｂ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/67",
+  "jp": "CFEV0059　★メヌエット発見２",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/68",
+  "jp": "CFEV0060　★メヌエット発見３",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/69",
+  "jp": "CFEV0061　★メヌエット発見４",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/70",
+  "jp": "CFEV0062_A　★壁画「残酷と慈悲」Ａ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/71",
+  "jp": "CFEV0062_B　★壁画「残酷と慈悲」Ｂ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/72",
+  "jp": "CFEV0063_A　★壁画「陰と陽」Ａ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/73",
+  "jp": "CFEV0063_B　★壁画「陰と陽」Ｂ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/74",
+  "jp": "CFEV0064_A　★壁画「醜と美」Ａ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/75",
+  "jp": "CFEV0064_B　★壁画「醜と美」Ｂ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/76",
+  "jp": "CFEV0065　★鏡に入れそう",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/77",
+  "jp": "CFEV0066　★サブイ様教団ギミック説明",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/78",
+  "jp": "CFEV0067　★光の伝説を読む",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/79",
+  "jp": "CFEV0068　★（新）アレグとソルフェージュ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/80",
+  "jp": "CFEV0069　★アレグ、テヌート初来訪",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/81",
+  "jp": "わらしべ02　シッポちょーだい",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/82",
+  "jp": "わらしべ03　１日って",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/83",
+  "jp": "わらしべ04　緑を多めに使ったから(曇り",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/84",
+  "jp": "わらしべ04　緑を多めに使ったから(晴れ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/85",
+  "jp": "わらしべ05　バアサンコワイ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/86",
+  "jp": "わらしべ06　スカスカする",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/87",
+  "jp": "わらしべ07　のど渇いた…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/88",
+  "jp": "わらしべ08　お金は逃げるもの",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/89",
+  "jp": "わらしべ09　くつが破れた…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/90",
+  "jp": "わらしべ10　チュー太郎を捕まえて",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/91",
+  "jp": "わらしべ11　うごけない",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/92",
+  "jp": "わらしべ12　いきできない",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/93",
+  "jp": "わらしべ13　いい指輪ね",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/94",
+  "jp": "わらしべ14A　苦しいよ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/95",
+  "jp": "わらしべ14B　風邪薬がないっ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/96",
+  "jp": "わらしべ14C　風邪薬持ってきたぞっ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/97",
+  "jp": "わらしべ17　母さん…",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/98",
+  "jp": "わらしべ18　鍋に穴が空いてる！",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/99",
+  "jp": "わらしべ19　ヤギ鍋ってウマイらしいな",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/100",
+  "jp": "わらしべ20A　魔法のキャンディ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/101",
+  "jp": "わらしべ20B　ヘンカンディの材料",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/102",
+  "jp": "わらしべ20C　写真撮ってきて",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/103",
+  "jp": "わらしべ20E　材料集めたぞ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/104",
+  "jp": "わらしべ20F　ヘンカンディ完成",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/105",
+  "jp": "わらしべ20G　夢かなう道具屋",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/106",
+  "jp": "わらしべ21A　ガラス玉",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/107",
+  "jp": "わらしべ21B　宝玉",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/108",
+  "jp": "わらしべ22　隠し扉",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/109",
+  "jp": "海賊クエスト01　ワウ溶岩洞にて",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/110",
+  "jp": "海賊クエスト02A　バロック城下町にて(1周",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/111",
+  "jp": "海賊クエスト02B　バロック城下町にて(2周",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:20/JPN/112",
+  "jp": "海賊クエスト03　ウッドブロックの林にて",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/0",
+  "jp": "花遊びをしている少女どちらかに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/1",
+  "jp": "ポルカの家に入る<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/2",
+  "jp": "どちらかの女の子に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/3",
+  "jp": "パン屋(rtd42)にマップジャンプする<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/4",
+  "jp": "黒ヤギ手前のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/5",
+  "jp": "分かれ道手前のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/6",
+  "jp": "寝不足男に話しかける\\n(アレグサイド、ビートサイドが存在)<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/7",
+  "jp": "おばあさんに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/8",
+  "jp": "町(Adt02)にマップジャンプする<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/9",
+  "jp": "民家2(Adt43)にマップジャンプする<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/10",
+  "jp": "会議室(Adt42)にマップジャンプする<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/11",
+  "jp": "診療所にマップジャンプする<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/12",
+  "jp": "一番奥の男の子の手前のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/13",
+  "jp": "ボス戦マップ(kzf70)にマップジャンプする<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/14",
+  "jp": "研究員に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/15",
+  "jp": "研究室(Bqj15)マップジャンプする<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/16",
+  "jp": "研究員に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/17",
+  "jp": "苦しんでいるおじさんに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/18",
+  "jp": "おばあさんに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/19",
+  "jp": "苦しんでいるおじさんに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/20",
+  "jp": "おばあさんに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/21",
+  "jp": "民家に入る<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/22",
+  "jp": "右手の道を奥まで行く<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/23",
+  "jp": "トラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/24",
+  "jp": "橋の真ん中辺りのトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/25",
+  "jp": "研究員に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/26",
+  "jp": "研究員に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/27",
+  "jp": "研究員に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/28",
+  "jp": "ROC04にマップジャンプ<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/29",
+  "jp": "入り口付近のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/30",
+  "jp": "POS_01側のボス手前のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/31",
+  "jp": "POS_02側のボス手前のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/32",
+  "jp": "CFEV0025_26　dld07_砂の滝出現",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/33",
+  "jp": "POS_02側のボス手前のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/34",
+  "jp": "POS_01側のボス手前のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/35",
+  "jp": "CFEV0027_28　dld14_砂の滝出現",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/36",
+  "jp": "階段付近のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/37",
+  "jp": "魂の欠片が6個未満の状態でボス手前のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/38",
+  "jp": "魂の欠片が6個以上の状態でボス手前のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/39",
+  "jp": "英雄の紋章を所持した状態で英雄の扉を調べる<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/40",
+  "jp": "壁にあいている穴の手前にあるトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/41",
+  "jp": "アリアのカギを持った状態でアリアの扉を調べる<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/42",
+  "jp": "中央道(fmt1)に行く<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/43",
+  "jp": "近くの池の手前にあるトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/44",
+  "jp": "WBK03にマップジャンプする<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/45",
+  "jp": "真ん中のオブジェクト(トリオ)に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/46",
+  "jp": "真ん中のオブジェクト(カルテット)に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/47",
+  "jp": "真ん中のオブジェクト(クインテット)に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/48",
+  "jp": "橋の入り口付近のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/49",
+  "jp": "ユニゾンから出る<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/50",
+  "jp": "ポルカの家に入る<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/51",
+  "jp": "ソルフェージュに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/52",
+  "jp": "真ん中付近のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/53",
+  "jp": "真ん中付近のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/54",
+  "jp": "真ん中付近のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/55",
+  "jp": "真ん中付近のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/56",
+  "jp": "長老に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/57",
+  "jp": "シスターに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/58",
+  "jp": "真ん中付近のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/59",
+  "jp": "真ん中付近のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/60",
+  "jp": "真ん中付近のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/61",
+  "jp": "真ん中付近のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/62",
+  "jp": "真ん中付近のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/63",
+  "jp": "マップ左奥の教団の石版に近づく<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/64",
+  "jp": "SBI02へマップジャンプする<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/65",
+  "jp": "LAM02へマップジャンプする<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/66",
+  "jp": "入口付近のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/67",
+  "jp": "LAM03へマップジャンプする<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/68",
+  "jp": "LAM04へマップジャンプする<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/69",
+  "jp": "LAM05へマップジャンプする<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/70",
+  "jp": "マップ入口正面の壁画に近づく<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/71",
+  "jp": "マップ入口正面の壁画に近づく<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/72",
+  "jp": "マップ奥の壁画に近づく<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/73",
+  "jp": "マップ奥の壁画に近づく<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/74",
+  "jp": "マップ右下の壁画に近づく<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/75",
+  "jp": "マップ右下の壁画に近づく<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/76",
+  "jp": "奥のマップジャンプ用鏡に近づく<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/77",
+  "jp": "入口のサブイ様像前のトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/78",
+  "jp": "E5210から再生してください<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/79",
+  "jp": "ソルフェージュ近くのトラップを踏む<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/80",
+  "jp": "tnt05にマップジャンプ",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/81",
+  "jp": "子供に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/82",
+  "jp": "家なし男に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/83",
+  "jp": "絵描きに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/84",
+  "jp": "絵描きに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/85",
+  "jp": "ジイサンに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/86",
+  "jp": "イワンに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/87",
+  "jp": "旅人Aに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/88",
+  "jp": "少年に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/89",
+  "jp": "旅人Aに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/90",
+  "jp": "旅人Bに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/91",
+  "jp": "弱っているたまねぎモンスターに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/92",
+  "jp": "弱っている魚モンスターに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/93",
+  "jp": "PCがビートの状態でおばさんに話しかける\\n(アレグサイドは欠番)<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/94",
+  "jp": "PCがビートの状態ででアジト入り口手前のトラップを踏む\\n(アレグサイド、ビートサイドが存在)<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/95",
+  "jp": "PCがビートの状態で店員に話しかける\\n(アレグサイドは欠番)<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/96",
+  "jp": "PCがビートの状態で子供に話しかける\\n(アレグサイドは欠番)<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/97",
+  "jp": "魔法使いモンスターに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/98",
+  "jp": "おばさんに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/99",
+  "jp": "ヤギ使いに話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/100",
+  "jp": "道具屋に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/101",
+  "jp": "研究員に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/102",
+  "jp": "アゴゴ好きの少年に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/103",
+  "jp": "研究員に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/104",
+  "jp": "研究員に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/105",
+  "jp": "道具屋に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/106",
+  "jp": "神官に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/107",
+  "jp": "神官に話しかける<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/108",
+  "jp": "扉の前の宝玉置き場を調べる<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/109",
+  "jp": "花の近くにいるエネミーの足元を調べる<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/110",
+  "jp": "店員に話しかけ、一番下の選択肢を選択<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/111",
+  "jp": "店員に話しかけ、一番下の選択肢を選択<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:21/JPN/112",
+  "jp": "ラッパのようなオブジェクトを調べ、3214と入力<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/0",
+  "jp": "エネミー技1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/1",
+  "jp": "エネミー技2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/6",
+  "jp": "エネミー技7",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/7",
+  "jp": "エネミー技8",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/12",
+  "jp": "エネミー技13",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/13",
+  "jp": "エネミー技14",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/18",
+  "jp": "エネミー技19",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/19",
+  "jp": "エネミー技20",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/20",
+  "jp": "エネミー技21",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/24",
+  "jp": "エネミー技25",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/25",
+  "jp": "エネミー技26",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/26",
+  "jp": "エネミー技27",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/30",
+  "jp": "エネミー技31",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/31",
+  "jp": "エネミー技32",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/32",
+  "jp": "エネミー技33",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/36",
+  "jp": "エネミー技37",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/37",
+  "jp": "エネミー技38",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/38",
+  "jp": "エネミー技39",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/42",
+  "jp": "エネミー技43",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/43",
+  "jp": "エネミー技44",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/44",
+  "jp": "エネミー技45",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/48",
+  "jp": "エネミー技49",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/49",
+  "jp": "エネミー技50",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/50",
+  "jp": "エネミー技51",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/54",
+  "jp": "エネミー技55",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/55",
+  "jp": "エネミー技56",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/60",
+  "jp": "エネミー技61",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/61",
+  "jp": "エネミー技62",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/66",
+  "jp": "エネミー技67",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/67",
+  "jp": "エネミー技68",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/72",
+  "jp": "エネミー技73",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/73",
+  "jp": "エネミー技74",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/74",
+  "jp": "エネミー技75",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/78",
+  "jp": "エネミー技79",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/79",
+  "jp": "エネミー技80",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/80",
+  "jp": "エネミー技81",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/84",
+  "jp": "エネミー技85",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/85",
+  "jp": "エネミー技86",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/86",
+  "jp": "エネミー技87",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/90",
+  "jp": "エネミー技91",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/91",
+  "jp": "エネミー技92",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/96",
+  "jp": "エネミー技97",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/97",
+  "jp": "エネミー技98",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/102",
+  "jp": "エネミー技103",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/103",
+  "jp": "エネミー技104",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/108",
+  "jp": "エネミー技109",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/109",
+  "jp": "エネミー技110",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/114",
+  "jp": "エネミー技115",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/115",
+  "jp": "エネミー技116",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/120",
+  "jp": "エネミー技121",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/121",
+  "jp": "エネミー技122",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/126",
+  "jp": "エネミー技127",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/127",
+  "jp": "エネミー技128",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/132",
+  "jp": "エネミー技133",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/133",
+  "jp": "エネミー技134",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/138",
+  "jp": "エネミー技139",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/139",
+  "jp": "エネミー技140",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/144",
+  "jp": "エネミー技145",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/145",
+  "jp": "エネミー技146",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/150",
+  "jp": "エネミー技151",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/151",
+  "jp": "エネミー技152",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/156",
+  "jp": "エネミー技157",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/157",
+  "jp": "エネミー技158",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/162",
+  "jp": "エネミー技163",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/163",
+  "jp": "エネミー技164",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/168",
+  "jp": "エネミー技169",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/169",
+  "jp": "エネミー技170",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/174",
+  "jp": "エネミー技175",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/175",
+  "jp": "エネミー技176",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/180",
+  "jp": "エネミー技181",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/181",
+  "jp": "エネミー技182",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/186",
+  "jp": "エネミー技187",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/187",
+  "jp": "エネミー技188",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/192",
+  "jp": "エネミー技193",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/193",
+  "jp": "エネミー技194",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/198",
+  "jp": "エネミー技199",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/199",
+  "jp": "エネミー技200",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/204",
+  "jp": "エネミー技205",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/205",
+  "jp": "エネミー技206",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/210",
+  "jp": "エネミー技211",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/211",
+  "jp": "エネミー技212",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/216",
+  "jp": "エネミー技217",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/217",
+  "jp": "エネミー技218",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/222",
+  "jp": "エネミー技223",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/223",
+  "jp": "エネミー技224",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/228",
+  "jp": "エネミー技229",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/229",
+  "jp": "エネミー技230",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/234",
+  "jp": "エネミー技235",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/235",
+  "jp": "エネミー技236",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/236",
+  "jp": "エネミー技237",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/240",
+  "jp": "エネミー技241",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/241",
+  "jp": "エネミー技242",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/242",
+  "jp": "エネミー技243",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/246",
+  "jp": "エネミー技247",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/247",
+  "jp": "エネミー技248",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/248",
+  "jp": "エネミー技249",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/252",
+  "jp": "エネミー技253",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/253",
+  "jp": "エネミー技254",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/254",
+  "jp": "エネミー技255",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/258",
+  "jp": "エネミー技259",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/259",
+  "jp": "エネミー技260",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/260",
+  "jp": "エネミー技261",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/264",
+  "jp": "エネミー技265",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/265",
+  "jp": "エネミー技266",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/266",
+  "jp": "エネミー技267",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/270",
+  "jp": "エネミー技271",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/271",
+  "jp": "エネミー技272",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/272",
+  "jp": "エネミー技273",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/276",
+  "jp": "エネミー技277",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/277",
+  "jp": "エネミー技278",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/278",
+  "jp": "エネミー技279",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/282",
+  "jp": "エネミー技283",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/283",
+  "jp": "エネミー技284",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/284",
+  "jp": "エネミー技285",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/288",
+  "jp": "エネミー技289",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/289",
+  "jp": "エネミー技290",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/290",
+  "jp": "エネミー技291",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/294",
+  "jp": "エネミー技295",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/295",
+  "jp": "エネミー技296",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/296",
+  "jp": "エネミー技297",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/300",
+  "jp": "エネミー技301",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/301",
+  "jp": "エネミー技302",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/302",
+  "jp": "エネミー技303",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/306",
+  "jp": "エネミー技307",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/307",
+  "jp": "エネミー技308",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/308",
+  "jp": "エネミー技309",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/312",
+  "jp": "エネミー技313",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/313",
+  "jp": "エネミー技314",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/314",
+  "jp": "エネミー技315",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/318",
+  "jp": "エネミー技319",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/319",
+  "jp": "エネミー技320",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/320",
+  "jp": "エネミー技321",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/324",
+  "jp": "エネミー技325",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/325",
+  "jp": "エネミー技326",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/330",
+  "jp": "エネミー技331",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/331",
+  "jp": "エネミー技332",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/336",
+  "jp": "エネミー技337",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/337",
+  "jp": "エネミー技338",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/342",
+  "jp": "エネミー技343",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/343",
+  "jp": "エネミー技344",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/344",
+  "jp": "エネミー技345",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/345",
+  "jp": "エネミー技346",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/348",
+  "jp": "エネミー技349",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/349",
+  "jp": "エネミー技350",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/350",
+  "jp": "エネミー技351",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/351",
+  "jp": "エネミー技352",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/354",
+  "jp": "エネミー技355",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/355",
+  "jp": "エネミー技356",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/356",
+  "jp": "エネミー技357",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/357",
+  "jp": "エネミー技358",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/362",
+  "jp": "エネミー技241",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/363",
+  "jp": "エネミー技242",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/364",
+  "jp": "エネミー技365",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/365",
+  "jp": "エネミー技366",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/366",
+  "jp": "エネミー技367",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/367",
+  "jp": "エネミー技368",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/372",
+  "jp": "エネミー技373",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/373",
+  "jp": "エネミー技374",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/378",
+  "jp": "エネミー技379",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/379",
+  "jp": "エネミー技380",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/384",
+  "jp": "エネミー技385",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/385",
+  "jp": "エネミー技386",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/386",
+  "jp": "エネミー技387",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/387",
+  "jp": "エネミー技388",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/388",
+  "jp": "エネミー技389",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/389",
+  "jp": "エネミー技390",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/390",
+  "jp": "エネミー技391",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/391",
+  "jp": "エネミー技392",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/392",
+  "jp": "エネミー技393",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/393",
+  "jp": "エネミー技394",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/394",
+  "jp": "エネミー技395",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/395",
+  "jp": "エネミー技396",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/396",
+  "jp": "エネミー技397",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/397",
+  "jp": "エネミー技398",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/402",
+  "jp": "エネミー技403",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/403",
+  "jp": "エネミー技404",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/408",
+  "jp": "エネミー技409",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/409",
+  "jp": "エネミー技410",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/410",
+  "jp": "エネミー技411",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/414",
+  "jp": "エネミー技415",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/415",
+  "jp": "エネミー技416",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/416",
+  "jp": "エネミー技417",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/420",
+  "jp": "エネミー技421",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/421",
+  "jp": "エネミー技422",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/422",
+  "jp": "エネミー技423",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/426",
+  "jp": "エネミー技427",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/427",
+  "jp": "エネミー技428",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/428",
+  "jp": "エネミー技429",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/432",
+  "jp": "エネミー技433",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/433",
+  "jp": "エネミー技434",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/438",
+  "jp": "エネミー技439",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/439",
+  "jp": "エネミー技440",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/444",
+  "jp": "エネミー技445",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/445",
+  "jp": "エネミー技446",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/450",
+  "jp": "エネミー技451",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/451",
+  "jp": "エネミー技452",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/456",
+  "jp": "エネミー技457",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/457",
+  "jp": "エネミー技458",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/458",
+  "jp": "エネミー技459",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/462",
+  "jp": "エネミー技463",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/463",
+  "jp": "エネミー技464",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/464",
+  "jp": "エネミー技465",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/468",
+  "jp": "エネミー技469",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/469",
+  "jp": "エネミー技470",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/474",
+  "jp": "エネミー技475",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/475",
+  "jp": "エネミー技476",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/480",
+  "jp": "エネミー技481",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/481",
+  "jp": "エネミー技482",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/486",
+  "jp": "エネミー技487",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/487",
+  "jp": "エネミー技488",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/492",
+  "jp": "エネミー技493",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/493",
+  "jp": "エネミー技494",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/498",
+  "jp": "エネミー技499",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/499",
+  "jp": "エネミー技500",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/504",
+  "jp": "エネミー技505",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/505",
+  "jp": "エネミー技506",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/510",
+  "jp": "エネミー技511",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/511",
+  "jp": "エネミー技512",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/516",
+  "jp": "エネミー技517",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/517",
+  "jp": "エネミー技518",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/518",
+  "jp": "エネミー技519",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/519",
+  "jp": "エネミー技520",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/520",
+  "jp": "エネミー技521",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/521",
+  "jp": "エネミー技522",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/522",
+  "jp": "エネミー技523",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/523",
+  "jp": "エネミー技524",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/524",
+  "jp": "エネミー技525",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/525",
+  "jp": "エネミー技526",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/526",
+  "jp": "エネミー技527",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/527",
+  "jp": "エネミー技528",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/528",
+  "jp": "エネミー技529",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/529",
+  "jp": "エネミー技530",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/530",
+  "jp": "エネミー技531",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/531",
+  "jp": "エネミー技532",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/532",
+  "jp": "エネミー技533",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/533",
+  "jp": "エネミー技534",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/534",
+  "jp": "エネミー技535",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/535",
+  "jp": "エネミー技536",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/536",
+  "jp": "エネミー技537",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/537",
+  "jp": "エネミー技538",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/538",
+  "jp": "エネミー技539",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/539",
+  "jp": "エネミー技540",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/540",
+  "jp": "エネミー技541",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/541",
+  "jp": "エネミー技542",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/546",
+  "jp": "エネミー技547",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/547",
+  "jp": "エネミー技548",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/548",
+  "jp": "エネミー技549",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/549",
+  "jp": "エネミー技550",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/550",
+  "jp": "エネミー技551",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/551",
+  "jp": "エネミー技552",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/552",
+  "jp": "エネミー技553",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/553",
+  "jp": "エネミー技554",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/558",
+  "jp": "エネミー技559",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/559",
+  "jp": "エネミー技560",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/564",
+  "jp": "エネミー技565",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/565",
+  "jp": "エネミー技566",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/570",
+  "jp": "エネミー技571",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/571",
+  "jp": "エネミー技572",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/572",
+  "jp": "エネミー技573",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/576",
+  "jp": "エネミー技577",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/577",
+  "jp": "エネミー技578",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/582",
+  "jp": "エネミー技583",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/583",
+  "jp": "エネミー技584",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/588",
+  "jp": "エネミー技589",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/589",
+  "jp": "エネミー技590",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/594",
+  "jp": "エネミー技595",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/595",
+  "jp": "エネミー技596",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/596",
+  "jp": "エネミー技597",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/600",
+  "jp": "エネミー技601",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/601",
+  "jp": "エネミー技602",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/606",
+  "jp": "エネミー技607",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/607",
+  "jp": "エネミー技608",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/609",
+  "jp": "エネミー技610",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/610",
+  "jp": "エネミー技611",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/611",
+  "jp": "エネミー技612",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/612",
+  "jp": "エネミー技613",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/613",
+  "jp": "エネミー技614",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/615",
+  "jp": "エネミー技616",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/616",
+  "jp": "エネミー技617",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/617",
+  "jp": "エネミー技618",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/618",
+  "jp": "エネミー技619",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/619",
+  "jp": "エネミー技620",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/621",
+  "jp": "エネミー技622",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/622",
+  "jp": "エネミー技623",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/623",
+  "jp": "エネミー技624",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/624",
+  "jp": "エネミー技625",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/625",
+  "jp": "エネミー技626",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/627",
+  "jp": "エネミー技628",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/628",
+  "jp": "エネミー技629",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/629",
+  "jp": "エネミー技630",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/630",
+  "jp": "エネミー技631",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/631",
+  "jp": "エネミー技632",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/633",
+  "jp": "エネミー技634",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/634",
+  "jp": "エネミー技635",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/635",
+  "jp": "エネミー技636",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/636",
+  "jp": "エネミー技637",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/637",
+  "jp": "エネミー技638",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/639",
+  "jp": "エネミー技640",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/640",
+  "jp": "エネミー技641",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/641",
+  "jp": "エネミー技642",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/644",
+  "jp": "エネミー技645",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/645",
+  "jp": "エネミー技646",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/646",
+  "jp": "エネミー技647",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/647",
+  "jp": "エネミー技648",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/648",
+  "jp": "エネミー技649",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/649",
+  "jp": "エネミー技650",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/650",
+  "jp": "エネミー技651",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/651",
+  "jp": "エネミー技652",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/652",
+  "jp": "エネミー技653",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/653",
+  "jp": "エネミー技654",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/655",
+  "jp": "エネミー技656",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/657",
+  "jp": "エネミー技658",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/659",
+  "jp": "エネミー技660",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/660",
+  "jp": "エネミー技661",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/661",
+  "jp": "エネミー技662",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/662",
+  "jp": "エネミー技663",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/663",
+  "jp": "エネミー技664",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/664",
+  "jp": "エネミー技665",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/665",
+  "jp": "エネミー技666",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/666",
+  "jp": "エネミー技667",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/667",
+  "jp": "エネミー技668",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/668",
+  "jp": "エネミー技669",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/669",
+  "jp": "エネミー技670",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/670",
+  "jp": "エネミー技671",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/671",
+  "jp": "エネミー技672",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/672",
+  "jp": "エネミー技673",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/673",
+  "jp": "エネミー技674",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/674",
+  "jp": "エネミー技675",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/675",
+  "jp": "エネミー技676",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/676",
+  "jp": "エネミー技677",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/677",
+  "jp": "エネミー技678",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/678",
+  "jp": "エネミー技679",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/679",
+  "jp": "エネミー技680",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/680",
+  "jp": "エネミー技681",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/681",
+  "jp": "エネミー技682",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/682",
+  "jp": "エネミー技683",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/683",
+  "jp": "エネミー技684",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/684",
+  "jp": "エネミー技685",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/685",
+  "jp": "エネミー技686",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/686",
+  "jp": "エネミー技687",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/687",
+  "jp": "エネミー技688",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/688",
+  "jp": "エネミー技689",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/689",
+  "jp": "エネミー技690",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/691",
+  "jp": "エネミー技692",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/693",
+  "jp": "エネミー技694",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/695",
+  "jp": "エネミー技696",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/696",
+  "jp": "エネミー技697",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/697",
+  "jp": "エネミー技698",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/698",
+  "jp": "エネミー技699",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/699",
+  "jp": "エネミー技700",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/700",
+  "jp": "エネミー技701",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/701",
+  "jp": "エネミー技702",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/703",
+  "jp": "エネミー技704",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/705",
+  "jp": "エネミー技706",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/707",
+  "jp": "エネミー技708",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/709",
+  "jp": "エネミー技710",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/711",
+  "jp": "エネミー技712",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/713",
+  "jp": "エネミー技714",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/714",
+  "jp": "エネミー技715",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/715",
+  "jp": "エネミー技716",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/716",
+  "jp": "エネミー技717",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/717",
+  "jp": "エネミー技718",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/718",
+  "jp": "エネミー技719",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/719",
+  "jp": "エネミー技720",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/726",
+  "jp": "エネミー技727",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/727",
+  "jp": "エネミー技728",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/728",
+  "jp": "エネミー技729",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/729",
+  "jp": "エネミー技730",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/730",
+  "jp": "エネミー技731",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/731",
+  "jp": "エネミー技732",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/733",
+  "jp": "エネミー技734",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/735",
+  "jp": "エネミー技736",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/737",
+  "jp": "エネミー技738",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/738",
+  "jp": "エネミー技739",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/739",
+  "jp": "エネミー技740",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/740",
+  "jp": "エネミー技741",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/741",
+  "jp": "エネミー技742",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/742",
+  "jp": "エネミー技743",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/743",
+  "jp": "エネミー技744",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/744",
+  "jp": "エネミー技745",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/745",
+  "jp": "エネミー技746",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/746",
+  "jp": "エネミー技747",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/747",
+  "jp": "エネミー技748",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/748",
+  "jp": "エネミー技749",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/749",
+  "jp": "エネミー技750",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/750",
+  "jp": "エネミー技751",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/751",
+  "jp": "エネミー技752",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/752",
+  "jp": "エネミー技753",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/753",
+  "jp": "エネミー技754",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/754",
+  "jp": "エネミー技755",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/755",
+  "jp": "エネミー技756",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/756",
+  "jp": "エネミー技757",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/757",
+  "jp": "エネミー技758",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/758",
+  "jp": "エネミー技759",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/759",
+  "jp": "エネミー技760",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/760",
+  "jp": "エネミー技761",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/761",
+  "jp": "エネミー技762",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/762",
+  "jp": "エネミー技763",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/763",
+  "jp": "エネミー技764",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/764",
+  "jp": "エネミー技765",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/765",
+  "jp": "エネミー技766",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/766",
+  "jp": "エネミー技767",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/767",
+  "jp": "エネミー技768",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/768",
+  "jp": "エネミー技769",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/769",
+  "jp": "エネミー技770",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/770",
+  "jp": "エネミー技771",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/771",
+  "jp": "エネミー技772",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/773",
+  "jp": "エネミー技774",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/775",
+  "jp": "エネミー技776",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/776",
+  "jp": "エネミー技777",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/777",
+  "jp": "エネミー技778",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/778",
+  "jp": "エネミー技779",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/779",
+  "jp": "エネミー技780",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/781",
+  "jp": "エネミー技782",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/783",
+  "jp": "エネミー技784",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/784",
+  "jp": "エネミー技785",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/785",
+  "jp": "エネミー技786",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/786",
+  "jp": "エネミー技787",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/787",
+  "jp": "エネミー技788",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/789",
+  "jp": "エネミー技790",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/791",
+  "jp": "エネミー技792",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/793",
+  "jp": "エネミー技794",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/795",
+  "jp": "エネミー技796",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/796",
+  "jp": "エネミー技797",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/797",
+  "jp": "エネミー技798",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/798",
+  "jp": "エネミー技799",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/799",
+  "jp": "エネミー技800",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/800",
+  "jp": "エネミー技801",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/801",
+  "jp": "エネミー技802",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/802",
+  "jp": "エネミー技803",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/803",
+  "jp": "エネミー技804",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/809",
+  "jp": "エネミー技810",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/810",
+  "jp": "エネミー技811",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/811",
+  "jp": "エネミー技812",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/812",
+  "jp": "エネミー技813",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/813",
+  "jp": "エネミー技814",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/814",
+  "jp": "エネミー技815",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/815",
+  "jp": "エネミー技816",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/816",
+  "jp": "エネミー技817",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/817",
+  "jp": "エネミー技818",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/818",
+  "jp": "エネミー技819",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/819",
+  "jp": "エネミー技820",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/821",
+  "jp": "エネミー技822",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/824",
+  "jp": "エネミー技825",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/825",
+  "jp": "エネミー技826",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/826",
+  "jp": "エネミー技827",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/827",
+  "jp": "エネミー技828",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/828",
+  "jp": "エネミー技829",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/829",
+  "jp": "エネミー技830",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/830",
+  "jp": "エネミー技831",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/831",
+  "jp": "エネミー技832",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/832",
+  "jp": "エネミー技833",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/833",
+  "jp": "エネミー技834",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/834",
+  "jp": "エネミー技835",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/835",
+  "jp": "エネミー技836",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/836",
+  "jp": "エネミー技837",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/837",
+  "jp": "エネミー技838",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/838",
+  "jp": "エネミー技839",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/839",
+  "jp": "エネミー技840",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/840",
+  "jp": "エネミー技841",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/841",
+  "jp": "エネミー技842",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/842",
+  "jp": "エネミー技843",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/843",
+  "jp": "エネミー技844",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/844",
+  "jp": "エネミー技845",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/845",
+  "jp": "エネミー技846",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/846",
+  "jp": "エネミー技847",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/847",
+  "jp": "エネミー技848",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/848",
+  "jp": "エネミー技849",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/849",
+  "jp": "エネミー技850",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/854",
+  "jp": "エネミー技855",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/855",
+  "jp": "エネミー技856",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/856",
+  "jp": "エネミー技857",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/857",
+  "jp": "エネミー技858",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/858",
+  "jp": "エネミー技859",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/862",
+  "jp": "エネミー技863",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/863",
+  "jp": "エネミー技864",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/864",
+  "jp": "エネミー技865",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/865",
+  "jp": "エネミー技866",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/871",
+  "jp": "エネミー技872",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/872",
+  "jp": "エネミー技873",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/873",
+  "jp": "エネミー技874",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/880",
+  "jp": "エネミー技881",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/881",
+  "jp": "エネミー技882",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/888",
+  "jp": "エネミー技889",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/889",
+  "jp": "エネミー技890",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/890",
+  "jp": "エネミー技891",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/891",
+  "jp": "エネミー技892",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/892",
+  "jp": "エネミー技893",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/893",
+  "jp": "エネミー技894",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/894",
+  "jp": "エネミー技895",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/895",
+  "jp": "エネミー技896",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/896",
+  "jp": "エネミー技897",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/901",
+  "jp": "エネミー技902",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/902",
+  "jp": "エネミー技903",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/907",
+  "jp": "エネミー技908",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/908",
+  "jp": "エネミー技909",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/909",
+  "jp": "エネミー技910",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/913",
+  "jp": "エネミー技914",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:10/JPN/914",
+  "jp": "エネミー技915",
+  "zh": ""
+ }
+]

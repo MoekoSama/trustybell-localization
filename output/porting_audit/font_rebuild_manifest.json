@@ -1,0 +1,76 @@
+{
+  "text_sha256": "322c42c017a0ed14eab4d9387afe6213ec392e5aa27b75441591cbe5e22fca9d",
+  "map_sha256": "beb386c7dada1571eb444bcb4c9865a8cc7a2d322e4a81c4ef71be1b14eb947f",
+  "style_policy": "100pct_authentic_handdrawn_zero_ttf",
+  "charmap_path": "e:\\Gemini\\trustybell_analysis\\output\\font_rebuild\\new_charmap.json",
+  "nanobanana_sheets": {
+    "p1": [
+      "e:\\Gemini\\trustybell_analysis\\work\\handdrawn_synth\\out_p1_batch0.jpg",
+      "e:\\Gemini\\trustybell_analysis\\work\\handdrawn_synth\\out_p1_batch1.jpg",
+      "e:\\Gemini\\trustybell_analysis\\work\\handdrawn_synth\\out_p1_batch2.jpg",
+      "e:\\Gemini\\trustybell_analysis\\work\\handdrawn_synth\\out_p1_batch3.jpg"
+    ],
+    "p1_g": [
+      "e:\\Gemini\\trustybell_analysis\\work\\handdrawn_synth\\out_p1g_batch0.jpg",
+      "e:\\Gemini\\trustybell_analysis\\work\\handdrawn_synth\\out_p1g_batch1.jpg",
+      "e:\\Gemini\\trustybell_analysis\\work\\handdrawn_synth\\out_p1g_batch2.jpg",
+      "e:\\Gemini\\trustybell_analysis\\work\\handdrawn_synth\\out_p1g_batch3.jpg"
+    ]
+  },
+  "p1_fnt": {
+    "label": "p1.fnt",
+    "output_path": "e:\\Gemini\\trustybell_analysis\\output\\font_rebuild\\p1.fnt",
+    "sha256": "c6b7e4f46b1b4872571a4e132ca106418404a3db1d0ca575a1eb9d6d8c9f88cc",
+    "rebuilt_bytes": 1550228,
+    "jp_original_bytes": 1598328,
+    "delta_bytes_vs_jp": -48100,
+    "bc_mode": "100pct_verbatim_jp_original_handdrawn",
+    "bc_total_glyphs": 186,
+    "mbc_total_glyphs": 3444,
+    "mbc_source_breakdown": {
+      "manual_strokes": 4,
+      "jp_original_non_kanji": 502,
+      "jp_original_kanji": 298,
+      "mod139_handdrawn_hanzi": 2451,
+      "nanobanana_handdrawn_192": 187,
+      "jp_derived_punct": 2
+    },
+    "width_mod4_glyphs_verified": 804
+  },
+  "p1_g_fnt": {
+    "label": "p1_g.fnt",
+    "output_path": "e:\\Gemini\\trustybell_analysis\\output\\font_rebuild\\p1_g.fnt",
+    "sha256": "e31a03f6feb2ef51476ae43ebba2784858328cf218bb4c28bab1617ab38e062c",
+    "rebuilt_bytes": 1526864,
+    "jp_original_bytes": 1676392,
+    "delta_bytes_vs_jp": -149528,
+    "bc_mode": "100pct_verbatim_jp_original_handdrawn",
+    "bc_total_glyphs": 174,
+    "mbc_total_glyphs": 3444,
+    "mbc_source_breakdown": {
+      "manual_strokes": 4,
+      "jp_original_non_kanji": 502,
+      "jp_original_kanji": 298,
+      "mod139_handdrawn_hanzi": 2451,
+      "nanobanana_handdrawn_192": 187,
+      "jp_derived_punct": 2
+    },
+    "width_mod4_glyphs_verified": 1049
+  },
+  "combined_decoded_bytes": 3077092,
+  "jp_combined_decoded_bytes": 3274720,
+  "combined_delta_vs_jp_bytes": -197628,
+  "corpus_coverage": {
+    "total_records_checked": 16744,
+    "total_visible_glyph_instances_checked": 289768,
+    "missing_bc": [],
+    "missing_mbc": [],
+    "coverage_100pct": true
+  },
+  "qa_sheets": [
+    "e:\\Gemini\\trustybell_analysis\\output\\font_rebuild\\qa_sheets\\qa_bc_ascii_comparison.png",
+    "e:\\Gemini\\trustybell_analysis\\output\\font_rebuild\\qa_sheets\\qa_mbc_punct_and_fullwidth.png",
+    "e:\\Gemini\\trustybell_analysis\\output\\font_rebuild\\qa_sheets\\qa_mbc_hanzi_samples.png",
+    "e:\\Gemini\\trustybell_analysis\\output\\font_rebuild\\qa_sheets\\qa_simulated_ingame_dialogue.png"
+  ]
+}

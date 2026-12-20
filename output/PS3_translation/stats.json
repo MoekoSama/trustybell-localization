@@ -1,0 +1,26 @@
+{
+ "other": {
+  "total": 664,
+  "unique": 228,
+  "eboot": 69,
+  "debug": 43
+ },
+ "fuzzy": {
+  "total": 1967,
+  "unique": 1205,
+  "eboot": 96,
+  "debug": 49
+ },
+ "exact": {
+  "total": 12762,
+  "unique": 5923,
+  "eboot": 1865,
+  "debug": 4245
+ },
+ "retranslate": {
+  "total": 3561,
+  "unique": 2739,
+  "eboot": 968,
+  "debug": 573
+ }
+}

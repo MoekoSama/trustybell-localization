@@ -1,0 +1,42 @@
+{
+  "before": [
+    200,
+    55,
+    790,
+    130,
+    40,
+    40,
+    0,
+    40,
+    -1,
+    1
+  ],
+  "after": [
+    200,
+    55,
+    790,
+    130,
+    80,
+    40,
+    0,
+    40,
+    -1,
+    1
+  ],
+  "changed": [
+    "0x2e58f",
+    "0x3288e",
+    "0x3288f",
+    "0x32890",
+    "0x32891"
+  ],
+  "label": "90b696bd",
+  "Life": {
+    "executable": "d86c9569d52a9b130ffe2b24df1cdc52b08bae346e49b283c342aaabf2d3d73e",
+    "archive": "d3b36159c31e1beedbdac5a89103bb44364cd50abad50900eef4f2a130f03eb6"
+  },
+  "Restore-LifePair": {
+    "executable": "c1e77d781f2d97dc78703cb9c24df8a4054a0316d56ee002ba0c4a311300b175",
+    "archive": "abdd42c813d21b31b72bbb305a189c5cd68cd4ca7cadb0f1047f42ebea419802"
+  }
+}

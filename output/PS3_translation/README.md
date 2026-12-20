@@ -1,0 +1,1 @@
+先处理 priority.json，再复核 fuzzy.json。priority 是 retranslate.json 去除 zzz01.e 和敌方技能编号后的子集。retranslate_unique 仅供估算，按原文精确去重，locations 保留所有位置。请勿把这些子集重复导入。exact 为原文相同且有对应译文的候选，未验证最终排版。other 保留空串、符号和技术标识。模糊候选包括标记变化、同文多译、按键、未变化译文、规范化匹配及长句三字片段检索后相似度至少 0.88 的近似句。重译参考按外部 PS3 同位置取得，可能错位。仅覆盖 JPN BTX，未包含可执行文件散列字符串或图片。

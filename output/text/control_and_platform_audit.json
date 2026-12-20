@@ -1,0 +1,42 @@
+{
+  "voice_sequence_mismatches": [
+    {
+      "stable_id": "btldata/script/tutorial/t0001.e#text:0/JPN/18",
+      "jp_voices": [
+        "18"
+      ],
+      "cn_voices": [
+        "19"
+      ],
+      "jp": "<n><y6><l6><m1><v18>このマークが出ている間に、防御ボタンを押せば、\\n防御できるんだった。<wv>",
+      "cn_360": "<y6><l6><m1><v19>敌人的攻击打过来时，\\n按下防御键就能防御来着。<wv>",
+      "cn_ps3": "<y6><l6><m1><v18><n>在这个标记出现时，\\n按下防御键就能防御来着。<wv>"
+    }
+  ],
+  "printf_spec_mismatches": [
+    {
+      "stable_id": "default.xex#text:10/JPN/1",
+      "jp": [
+        "%.1f"
+      ],
+      "cn": []
+    }
+  ],
+  "malformed_brackets": [],
+  "jp_only_breakdown": {
+    "placeholder_or_debug": 528,
+    "empty_jp": 272,
+    "visible_jp_untranslated": 347,
+    "ascii_or_english": 252,
+    "tags_only": 3,
+    "ending_e8050_review": 125,
+    "debug_room_zzz01": 352
+  },
+  "empty_jp_slots_in_360_csv": 22,
+  "empty_jp_slots_in_ps3_csv": 4,
+  "known_platform_review_items": [
+    "btldata/script/tutorial/t0001.e#text:0/JPN/18 (voice <v18> vs 360 <v19>, missing guard-mark cue)",
+    "btldata/script/tutorial/t0001.e#text:0/JPN/20 (LB/RB abbreviated as LR)",
+    "default.xex#text:8/JPN/0 (console save/power/storage warning simplified to PC wording)"
+  ]
+}

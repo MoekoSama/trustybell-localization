@@ -1,0 +1,1632 @@
+[
+ {
+  "stable_id": "cfdata/adg02.e#text:1/JPN/5",
+  "jp": "[わらしべクエスト12]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/adt44.e#text:0/JPN/12",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/agg01.e#text:1/JPN/37",
+  "jp": "[わらしべ20 シーン3 発生]　※メッセージではないです",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/agg01.e#text:1/JPN/38",
+  "jp": "[わらしべ20 シーン4 発生]　※メッセージではないです",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/agg02.e#text:0/JPN/27",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/agn04.e#text:1/JPN/3",
+  "jp": "[わらしべ05 発生]　※メッセージではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ara07.e#text:1/JPN/9",
+  "jp": "[わらしべ21 宝玉取得イベント]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bel01.e#text:1/JPN/23",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bel03.e#text:1/JPN/6",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj09.e#text:0/JPN/7",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj15.e#text:1/JPN/8",
+  "jp": "[CFEV0017シーン１発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj15.e#text:1/JPN/12",
+  "jp": "[CFEV0020_03 クエスト発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj15.e#text:1/JPN/16",
+  "jp": "[cfev0020_03 魔道書持ってきた]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj15.e#text:1/JPN/19",
+  "jp": "[わらしべ20 シーン2 発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj15.e#text:1/JPN/21",
+  "jp": "[わらしべ20 シーン5 発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj15.e#text:1/JPN/22",
+  "jp": "[わらしべ20 シーン6 発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj15.e#text:1/JPN/24",
+  "jp": "[CFEV0017シーン3発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj16.e#text:1/JPN/81",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj18.e#text:0/JPN/6",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm02.e#text:1/JPN/84",
+  "jp": "[わらしべ21 神父イベント]　※メッセージではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm02.e#text:1/JPN/98",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm03.e#text:1/JPN/104",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm40.e#text:1/JPN/22",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm41.e#text:1/JPN/8",
+  "jp": "[CFEV0018 シーン2 実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm41.e#text:1/JPN/10",
+  "jp": "[CFEV0018 シーン4 実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm41.e#text:1/JPN/15",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm44.e#text:1/JPN/11",
+  "jp": "[デフォルトメッセージ01]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm44.e#text:1/JPN/12",
+  "jp": "[デフォルトメッセージ02]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm44.e#text:1/JPN/13",
+  "jp": "[デフォルトメッセージ03]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm49.e#text:1/JPN/9",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/cbs01.e#text:1/JPN/7",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/cnt41.e#text:0/JPN/8",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/cnt42.e#text:1/JPN/5",
+  "jp": "[わらしべクエスト10]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/elg02.e#text:1/JPN/29",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/elg02.e#text:1/JPN/30",
+  "jp": "[CFEV0048実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt04.e#text:1/JPN/5",
+  "jp": "[わらしべ17実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt05.e#text:2/JPN/3",
+  "jp": "[ギミック起動]　※メッセージではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt06.e#text:2/JPN/2",
+  "jp": "[ギミック起動]　※メッセージではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt07.e#text:2/JPN/2",
+  "jp": "ダミー",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt08.e#text:2/JPN/2",
+  "jp": "ダミー",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftj40.e#text:1/JPN/13",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm01.e#text:1/JPN/14",
+  "jp": "[ミニイベント実行]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm03.e#text:1/JPN/14",
+  "jp": "[わらしべ08 発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm03.e#text:1/JPN/17",
+  "jp": "[CFEV0018 シーン1 発生]　※メッセージではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm03.e#text:1/JPN/22",
+  "jp": "[２回目以降の会話(獲得最高ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm06.e#text:1/JPN/22",
+  "jp": "わらしべ08 発生]　※テキストではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm06.e#text:1/JPN/28",
+  "jp": "[CFEV0018 シーン1 発生]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm06.e#text:1/JPN/29",
+  "jp": "[CFEV0018 シーン3 実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm06.e#text:1/JPN/40",
+  "jp": "[２回目以降の会話(獲得最高ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm41.e#text:0/JPN/17",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm44.e#text:1/JPN/5",
+  "jp": "[お金入手処理]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/gls01.e#text:0/JPN/6",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/gls05.e#text:1/JPN/6",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/hno01.e#text:1/JPN/10",
+  "jp": "[岩戸を開くスイッチのイベント]　※メッセージではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/hno02.e#text:1/JPN/13",
+  "jp": "[わらしべ20　シーン7 実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/hno02.e#text:1/JPN/16",
+  "jp": "[わらしべ20 シーン1 実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/hno03.e#text:0/JPN/7",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/kzf58.e#text:0/JPN/6",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt01.e#text:2/JPN/5",
+  "jp": "[火を取る]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt02.e#text:2/JPN/2",
+  "jp": "ダミー",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt03.e#text:2/JPN/3",
+  "jp": "[燭台処理]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt03.e#text:2/JPN/4",
+  "jp": "[青火をとる]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt04.e#text:2/JPN/1",
+  "jp": "[火を取る処理]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt05.e#text:2/JPN/2",
+  "jp": "ダミー",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt05.e#text:2/JPN/3",
+  "jp": "[赤火をとる]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/nis01.e#text:1/JPN/4",
+  "jp": "[CFEV0044]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/nis01.e#text:1/JPN/6",
+  "jp": "[CFEV0047]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/nis03.e#text:1/JPN/4",
+  "jp": "[CFEV0031 実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/roc08.e#text:0/JPN/6",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rtd01.e#text:1/JPN/51",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rtd43.e#text:1/JPN/4",
+  "jp": "[わらしべクエスト14関連イベント]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rtd44.e#text:1/JPN/10",
+  "jp": "[わらしべ13 かぜ薬取得イベント]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rtd46.e#text:1/JPN/18",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rty02.e#text:0/JPN/4",
+  "jp": "[鉄格子が開かないイベント]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rty02.e#text:0/JPN/5",
+  "jp": "[鉄格子をあけるイベント]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rty04.e#text:1/JPN/21",
+  "jp": "[わらしべ14 終了イベント]　※メッセージではないです",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rvb02.e#text:0/JPN/7",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/svh01.e#text:1/JPN/7",
+  "jp": "[紙を取る]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/svh02.e#text:1/JPN/26",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt02.e#text:1/JPN/8",
+  "jp": "[CfEv0001実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt04.e#text:1/JPN/49",
+  "jp": "[２回目以降のメッセージ(最高獲得ランクで変更)]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt42.e#text:1/JPN/10",
+  "jp": "[わらしべ18 発生]　※メッセージではありません",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt43.e#text:1/JPN/9",
+  "jp": "[CFEV0003発生]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/wau06.e#text:1/JPN/9",
+  "jp": "[海賊クエスト01]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/wbk01.e#text:1/JPN/7",
+  "jp": "[２回目以降のメッセージ]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/wbk03.e#text:1/JPN/8",
+  "jp": "[わらしべクエスト11 発生]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp01.e#text:1/JPN/3",
+  "jp": "[CfEv0038_01 実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp01.e#text:1/JPN/4",
+  "jp": "[CfEv0038_01 クリア後]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp01.e#text:1/JPN/5",
+  "jp": "[CfEv0038_01 リセット処理]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp04.e#text:1/JPN/3",
+  "jp": "[CfEv0038_02 開始]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp04.e#text:1/JPN/4",
+  "jp": "[CfEv0038_02 クリア後]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp04.e#text:1/JPN/5",
+  "jp": "[CfEv0038_02 リセット]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp07.e#text:1/JPN/3",
+  "jp": "[CfEv0038_03 開始]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp07.e#text:1/JPN/4",
+  "jp": "[CfEv0038_03 クリア後]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp07.e#text:1/JPN/5",
+  "jp": "[CfEv0038_03 リセット]",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp10.e#text:1/JPN/2",
+  "jp": "[わらしべ22実行]",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:1/JPN/0",
+  "jp": "ＩＤ順<<>仮<>>",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/0",
+  "jp": "alg通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/1",
+  "jp": "alg通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/2",
+  "jp": "alg通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/11",
+  "jp": "plk通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/12",
+  "jp": "plk通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/13",
+  "jp": "plk通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/25",
+  "jp": "bet通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/26",
+  "jp": "bet通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/27",
+  "jp": "bet通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/32",
+  "jp": "bet必殺光3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/33",
+  "jp": "bet必殺闇3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/38",
+  "jp": "cpn通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/39",
+  "jp": "cpn通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/40",
+  "jp": "cpn通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/52",
+  "jp": "vol通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/53",
+  "jp": "vol通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/54",
+  "jp": "vol通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/63",
+  "jp": "sls通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/64",
+  "jp": "sls通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/65",
+  "jp": "sls通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/74",
+  "jp": "jrb通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/75",
+  "jp": "jrb通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/76",
+  "jp": "jrb通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/85",
+  "jp": "fst通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/86",
+  "jp": "fst通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/87",
+  "jp": "fst通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/96",
+  "jp": "clv通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/97",
+  "jp": "clv通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/98",
+  "jp": "clv通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/107",
+  "jp": "mch通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/108",
+  "jp": "mch通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/109",
+  "jp": "mch通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/118",
+  "jp": "crs_通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/119",
+  "jp": "crs_通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/120",
+  "jp": "crs_通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/125",
+  "jp": "srn_通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/126",
+  "jp": "srn_通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:7/JPN/127",
+  "jp": "srn_通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/0",
+  "jp": "通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/1",
+  "jp": "通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/2",
+  "jp": "通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/11",
+  "jp": "通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/12",
+  "jp": "通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/13",
+  "jp": "通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/25",
+  "jp": "通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/26",
+  "jp": "通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/27",
+  "jp": "通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/38",
+  "jp": "通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/39",
+  "jp": "通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/40",
+  "jp": "通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/52",
+  "jp": "通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/53",
+  "jp": "通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/54",
+  "jp": "通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/63",
+  "jp": "通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/64",
+  "jp": "通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/65",
+  "jp": "通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/74",
+  "jp": "通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/75",
+  "jp": "通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/76",
+  "jp": "通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/85",
+  "jp": "通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/86",
+  "jp": "通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/87",
+  "jp": "通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/96",
+  "jp": "通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/97",
+  "jp": "通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/98",
+  "jp": "通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/107",
+  "jp": "通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/108",
+  "jp": "通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/109",
+  "jp": "通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/118",
+  "jp": "通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/119",
+  "jp": "通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/120",
+  "jp": "通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/125",
+  "jp": "通常1",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/126",
+  "jp": "通常2",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/127",
+  "jp": "通常3",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/132",
+  "jp": "ＰＣ技133",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/133",
+  "jp": "ＰＣ技134",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/134",
+  "jp": "ＰＣ技135",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/135",
+  "jp": "ＰＣ技136",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/136",
+  "jp": "ＰＣ技137",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/137",
+  "jp": "ＰＣ技138",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/138",
+  "jp": "ＰＣ技139",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/139",
+  "jp": "ＰＣ技140",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/140",
+  "jp": "ＰＣ技141",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/141",
+  "jp": "ＰＣ技142",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/142",
+  "jp": "ＰＣ技143",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/143",
+  "jp": "ＰＣ技144",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/144",
+  "jp": "ＰＣ技145",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/145",
+  "jp": "ＰＣ技146",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/146",
+  "jp": "ＰＣ技147",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/147",
+  "jp": "ＰＣ技148",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/148",
+  "jp": "ＰＣ技149",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/149",
+  "jp": "ＰＣ技150",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/150",
+  "jp": "ＰＣ技151",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/151",
+  "jp": "ＰＣ技152",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/152",
+  "jp": "ＰＣ技153",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/153",
+  "jp": "ＰＣ技154",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/154",
+  "jp": "ＰＣ技155",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/155",
+  "jp": "ＰＣ技156",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/156",
+  "jp": "ＰＣ技157",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/157",
+  "jp": "ＰＣ技158",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/158",
+  "jp": "ＰＣ技159",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/159",
+  "jp": "ＰＣ技160",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/160",
+  "jp": "ＰＣ技161",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/161",
+  "jp": "ＰＣ技162",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/162",
+  "jp": "ＰＣ技163",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/163",
+  "jp": "ＰＣ技164",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/164",
+  "jp": "ＰＣ技165",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/165",
+  "jp": "ＰＣ技166",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/166",
+  "jp": "ＰＣ技167",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/167",
+  "jp": "ＰＣ技168",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/168",
+  "jp": "ＰＣ技169",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/169",
+  "jp": "ＰＣ技170",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/170",
+  "jp": "ＰＣ技171",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/171",
+  "jp": "ＰＣ技172",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/172",
+  "jp": "ＰＣ技173",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/173",
+  "jp": "ＰＣ技174",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/174",
+  "jp": "ＰＣ技175",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/175",
+  "jp": "ＰＣ技176",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/176",
+  "jp": "ＰＣ技177",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/177",
+  "jp": "ＰＣ技178",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/178",
+  "jp": "ＰＣ技179",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/179",
+  "jp": "ＰＣ技180",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/180",
+  "jp": "ＰＣ技181",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/181",
+  "jp": "ＰＣ技182",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/182",
+  "jp": "ＰＣ技183",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/183",
+  "jp": "ＰＣ技184",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/184",
+  "jp": "ＰＣ技185",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/185",
+  "jp": "ＰＣ技186",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/186",
+  "jp": "ＰＣ技187",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/187",
+  "jp": "ＰＣ技188",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/188",
+  "jp": "ＰＣ技189",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/189",
+  "jp": "ＰＣ技190",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/190",
+  "jp": "ＰＣ技191",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/191",
+  "jp": "ＰＣ技192",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/192",
+  "jp": "ＰＣ技193",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/193",
+  "jp": "ＰＣ技194",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/194",
+  "jp": "ＰＣ技195",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/195",
+  "jp": "ＰＣ技196",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/196",
+  "jp": "ＰＣ技197",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/197",
+  "jp": "ＰＣ技198",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/198",
+  "jp": "ＰＣ技199",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:8/JPN/199",
+  "jp": "ＰＣ技200",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:11/JPN/119",
+  "jp": "エネミー120",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:11/JPN/120",
+  "jp": "エネミー121",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:11/JPN/121",
+  "jp": "エネミー122",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:11/JPN/122",
+  "jp": "エネミー123",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:11/JPN/123",
+  "jp": "エネミー124",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:11/JPN/124",
+  "jp": "エネミー125",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:11/JPN/125",
+  "jp": "エネミー126",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:11/JPN/126",
+  "jp": "エネミー127",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/433",
+  "jp": "\\nアイテム説明文433",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/434",
+  "jp": "\\nアイテム説明文434",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/435",
+  "jp": "\\nアイテム説明文435",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/436",
+  "jp": "\\nアイテム説明文436",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/437",
+  "jp": "\\nアイテム説明文437",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/438",
+  "jp": "\\nアイテム説明文438",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/439",
+  "jp": "\\nアイテム説明文439",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/440",
+  "jp": "\\nアイテム説明文440",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/441",
+  "jp": "\\nアイテム説明文441",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/442",
+  "jp": "\\nアイテム説明文442",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/443",
+  "jp": "\\nアイテム説明文443",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/444",
+  "jp": "\\nアイテム説明文444",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/445",
+  "jp": "\\nアイテム説明文445",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/446",
+  "jp": "\\nアイテム説明文446",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/447",
+  "jp": "\\nアイテム説明文447",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/448",
+  "jp": "\\nアイテム説明文448",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/449",
+  "jp": "\\nアイテム説明文449",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/450",
+  "jp": "\\nアイテム説明文450",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/451",
+  "jp": "\\nアイテム説明文451",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/452",
+  "jp": "\\nアイテム説明文452",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/453",
+  "jp": "\\nアイテム説明文453",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/454",
+  "jp": "\\nアイテム説明文454",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/455",
+  "jp": "\\nアイテム説明文455",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/456",
+  "jp": "\\nアイテム説明文456",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/457",
+  "jp": "\\nアイテム説明文457",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/458",
+  "jp": "\\nアイテム説明文458",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/459",
+  "jp": "\\nアイテム説明文459",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/460",
+  "jp": "\\nアイテム説明文460",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/461",
+  "jp": "\\nアイテム説明文461",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/462",
+  "jp": "\\nアイテム説明文462",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/463",
+  "jp": "\\nアイテム説明文463",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/464",
+  "jp": "\\nアイテム説明文464",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/465",
+  "jp": "\\nアイテム説明文465",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/466",
+  "jp": "\\nアイテム説明文466",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/467",
+  "jp": "\\nアイテム説明文467",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/468",
+  "jp": "\\nアイテム説明文468",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/469",
+  "jp": "\\nアイテム説明文469",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/470",
+  "jp": "\\nアイテム説明文470",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/471",
+  "jp": "\\nアイテム説明文471",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/472",
+  "jp": "\\nアイテム説明文472",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/473",
+  "jp": "\\nアイテム説明文473",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/474",
+  "jp": "\\nアイテム説明文474",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/475",
+  "jp": "\\nアイテム説明文475",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/476",
+  "jp": "\\nアイテム説明文476",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/477",
+  "jp": "\\nアイテム説明文477",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/478",
+  "jp": "\\nアイテム説明文478",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/479",
+  "jp": "\\nアイテム説明文479",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/480",
+  "jp": "\\nアイテム説明文480",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/481",
+  "jp": "\\nアイテム説明文481",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/482",
+  "jp": "\\nアイテム説明文482",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/483",
+  "jp": "\\nアイテム説明文483",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/484",
+  "jp": "\\nアイテム説明文484",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/485",
+  "jp": "\\nアイテム説明文485",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/486",
+  "jp": "\\nアイテム説明文486",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/487",
+  "jp": "\\nアイテム説明文487",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/488",
+  "jp": "\\nアイテム説明文488",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/489",
+  "jp": "\\nアイテム説明文489",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/490",
+  "jp": "\\nアイテム説明文490",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/491",
+  "jp": "\\nアイテム説明文491",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/492",
+  "jp": "\\nアイテム説明文492",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/493",
+  "jp": "\\nアイテム説明文493",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/494",
+  "jp": "\\nアイテム説明文494",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/495",
+  "jp": "\\nアイテム説明文495",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/496",
+  "jp": "\\nアイテム説明文496",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/497",
+  "jp": "\\nアイテム説明文497",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/498",
+  "jp": "\\nアイテム説明文498",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/499",
+  "jp": "\\nアイテム説明文499",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/500",
+  "jp": "\\nアイテム説明文500",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/501",
+  "jp": "\\nアイテム説明文501",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/502",
+  "jp": "\\nアイテム説明文502",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/503",
+  "jp": "\\nアイテム説明文503",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/504",
+  "jp": "\\nアイテム説明文504",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/505",
+  "jp": "\\nアイテム説明文505",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/506",
+  "jp": "\\nアイテム説明文506",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/507",
+  "jp": "\\nアイテム説明文507",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/508",
+  "jp": "\\nアイテム説明文508",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/509",
+  "jp": "\\nアイテム説明文509",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/510",
+  "jp": "\\nアイテム説明文510",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/511",
+  "jp": "\\nアイテム説明文511",
+  "zh": ""
+ }
+]

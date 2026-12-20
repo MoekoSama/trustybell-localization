@@ -1,0 +1,57 @@
+{
+  "jp_writeback_targets": 16744,
+  "external_only_ref_records": 1902,
+  "total_union_records": 18646,
+  "cn360_total": 14822,
+  "cnps3_total": 12467,
+  "quarantined_files": [
+    "cfdata/e8020.e",
+    "cfdata/zzz01.e"
+  ],
+  "quarantined_jp_records": 4485,
+  "human_proofread_loaded": 0,
+  "jp_status_counts": {
+    "JP_only": 1879,
+    "JP+360+PS3": 10522,
+    "JP+PS3_only": 81,
+    "JP+360_only": 4262
+  },
+  "primary_source_counts": {
+    "untranslated_jp": 1331,
+    "cn_360_candidate": 10668,
+    "empty_jp_preserved": 298,
+    "quarantined_hold_jp": 4447
+  },
+  "external_status_counts": {
+    "360_only_noJP": 38,
+    "PS3_only_noJP": 1864
+  },
+  "cn360_vs_ps3_on_shared_jp": {
+    "raw_diff": 3095,
+    "norm_body_diff_without_n": 3012,
+    "n_tag_only_diff": 83
+  },
+  "character_stats_strict_gt127": {
+    "cn360_non_ascii": 2678,
+    "cn360_hanzi": 2611,
+    "cnps3_non_ascii": 2757,
+    "cnps3_hanzi": 2683,
+    "union_non_ascii": 2770,
+    "union_hanzi": 2696,
+    "charmap_total_entries": 2703,
+    "charmap_unused_in_360_csv": 90,
+    "charmap_unused_in_ps3_csv": 18
+  },
+  "jp_only_breakdown": {
+    "placeholder_or_debug": 528,
+    "empty_jp": 272,
+    "visible_jp_untranslated": 347,
+    "ascii_or_english": 252,
+    "tags_only": 3,
+    "ending_e8050_review": 125,
+    "debug_room_zzz01": 352
+  },
+  "options_unknown_count": 0,
+  "voice_sequence_mismatches_count": 1,
+  "printf_spec_mismatches_count": 1
+}

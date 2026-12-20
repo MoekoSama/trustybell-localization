@@ -1,0 +1,3322 @@
+[
+ {
+  "stable_id": "btldata/script/tutorial/t0001.e#text:0/JPN/0",
+  "jp": "<y6><l6><m1>t0001",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0001.e#text:0/JPN/24",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0001.e#text:0/JPN/25",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0001.e#text:0/JPN/26",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0001.e#text:0/JPN/27",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0001.e#text:0/JPN/28",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0001.e#text:0/JPN/29",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0002.e#text:0/JPN/0",
+  "jp": "<y6><l6><m1>t0002<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0002.e#text:0/JPN/26",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0002.e#text:0/JPN/27",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0002.e#text:0/JPN/28",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0002.e#text:0/JPN/29",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0003.e#text:0/JPN/0",
+  "jp": "<y6><l6><m1><g1>t0003<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0003.e#text:0/JPN/34",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0003.e#text:0/JPN/35",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0003.e#text:0/JPN/36",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0003.e#text:0/JPN/37",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0003.e#text:0/JPN/38",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "btldata/script/tutorial/t0003.e#text:0/JPN/39",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/adg01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/adg02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/adt01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/adt02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/adt41.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/adt42.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/adt43.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/agg01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/agg40.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/agn01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/agn03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/agn04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ags01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ags02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ags03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ags04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ara01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ara02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ara03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ara05.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ara07.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bel01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bel02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bel03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bel04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bel40.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqf01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqf44.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqf48.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj11.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj12.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj15.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqj16.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm40.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm41.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm43.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm44.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm45.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm46.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/bqm49.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/cbl01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/cbs01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/cnt03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/cnt40.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/cnt42.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/cst01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/dld07.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/dld14.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/dld15.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/dld16.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/elg01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/elg02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/elg03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt05.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt06.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt07.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt08.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt10.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt12.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/fmt14.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftj40.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm06.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm40.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm42.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm43.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm44.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ftm45.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/gls05.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/hno01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/hno02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/ktm06.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/kts02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/kzf01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/kzf40.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/kzf41.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/kzf70.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lam01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lam02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lam03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lam03.e#text:1/JPN/5",
+  "jp": "！！<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lam04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lam05.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lam06.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lam06.e#text:1/JPN/1",
+  "jp": "？？？？？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lam07.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lam07.e#text:1/JPN/2",
+  "jp": "？？？？？",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lam08.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lam09.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lam10.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lib.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt05.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt06.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt07.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/lnt08.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/nis01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/nis03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/roc01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/roc04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/roc04.e#text:1/JPN/18",
+  "jp": "……………。<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/roc09.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/roc11.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rtd01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rtd03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rtd41.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rtd42.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rtd43.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rtd44.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rtd45.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rtd46.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rty01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rty04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/rvb01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/sbi02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/sbi03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/sbi04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/sbi04.e#text:1/JPN/60",
+  "jp": "？<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/sbi05.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/svh01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/svh02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/svh04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tcd01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tcd02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tcd03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tcd04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tcd05.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tcd06.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tcd07.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tcd08.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnk01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt04.e#text:1/JPN/59",
+  "jp": "？？<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt05.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt05.e#text:1/JPN/21",
+  "jp": "？？<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt40.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt40.e#text:1/JPN/20",
+  "jp": "！？<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt42.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt43.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt45.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/tnt45.e#text:1/JPN/12",
+  "jp": "！？<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/uns22.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/uns23.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/wau01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/wau06.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/wbk01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/wbk02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/wbk03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp01.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp02.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp03.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp04.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp05.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp06.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp07.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp08.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp09.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/xlp10.e#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/28",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/379",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/643",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1103",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/1877",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2029",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2145",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2146",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2604",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2840",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/2976",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3180",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3532",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3632",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3783",
+  "jp": "？？<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3814",
+  "jp": "？？<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3818",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3834",
+  "jp": "！？<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3945",
+  "jp": "！？<w>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3957",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3958",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3959",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3960",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3961",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3962",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3963",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3964",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3965",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3966",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3967",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3984",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3985",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3986",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3987",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3988",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3989",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3990",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3991",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3992",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3993",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/3994",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:1/JPN/4362",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/zzz01.e#text:13/JPN/14",
+  "jp": "E3120_100",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e0005.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0005<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e0010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0010<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e0010_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0010<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e0020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e0020_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e0020_020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e0020_030.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e0020_040.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e0020_050.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e0020_060.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e0020_065.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e0020_070.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e0030.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0030<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e0040.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0040<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1000.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1000<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1005.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1005<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1010<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1020.e#text:0/JPN/5",
+  "jp": "<d48><v5><u><g>　<w9500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1030.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1030<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1030_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e0020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1040.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1040<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1050.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1050<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1055.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1055<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1060.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1060<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1060.e#text:0/JPN/2",
+  "jp": "<d48><u><g>…<w3500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1070.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1070<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1080.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1080<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1080_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1080<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1080_020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1080<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1080_030.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1080<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1080_040.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1080<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1090.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1090<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1090_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1090<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1100.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1100<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1110.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1110<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1120.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1120.e#text:0/JPN/6",
+  "jp": "<d48><v6><u><g>　<w1250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1130.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1130<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1130_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1130<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1140.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1140<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1140.e#text:0/JPN/19",
+  "jp": "<d48><v19><u><g>…<w1500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1140.e#text:0/JPN/35",
+  "jp": "<d48><v35><u><g>…<w1500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1140_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1040<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1141.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1140<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1141.e#text:0/JPN/19",
+  "jp": "<d48><v19><u><g>…<w1500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1141.e#text:0/JPN/35",
+  "jp": "<d48><v35><u><g>…<w1500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1150.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1150<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1160.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1160<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1170.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1170<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1170_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1170<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1180.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1180<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1190.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1190<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1195.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1195<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1200.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1200<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1210.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1210<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1220.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1220<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1230.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1230<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1231.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1230<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1235.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1235<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1240.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1240<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1250.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1250<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1260.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1260<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1270.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1270<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1280.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1280<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1280_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1280<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e1280_020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e1280<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2000.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2000<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2010<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2030.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2030<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2035.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2035<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2040.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2040<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2050.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2050<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2060.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2060<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2070.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2070<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2080.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2080<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2080_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2080<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2090.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2090<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2090.e#text:0/JPN/18",
+  "jp": "<d48><v18><u><g>…<w2000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2100.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2100<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2102.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2102<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2103.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2103<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2104.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2104<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2107.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2107<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2108.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2108<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2110.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2110<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2115.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2115<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2120.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2130.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2130<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2140.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2140<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2150.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2150<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2160.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2160<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2170.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2170<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2180.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2180<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2190.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2190<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2200.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2200<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2210.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2210<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2220.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2220<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2220.e#text:0/JPN/4",
+  "jp": "<d48><v4><u><w4000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2230.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2230<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e2231.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2230<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3000.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3000<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3010<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3030.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3030<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3040.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3040<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3050.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e2110<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3060.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3060<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3070.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3070<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3075.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3080<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3075.e#text:0/JPN/8",
+  "jp": "<d48><v8><u><g>…<w1500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3080.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3080<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3080.e#text:0/JPN/8",
+  "jp": "<d48><v8><u><g>…<w1500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3090.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3090<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3090_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3090<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3100.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3100<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3110.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3110<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3120.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3120_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3120_020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3120_030.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3120_040.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3120_050.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3120_060.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3120_070.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3120_080.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3120_090.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3120_100.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e3120_110.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e3120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4000.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4000<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4010<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4030.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4030<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4040.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4040<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4040.e#text:0/JPN/13",
+  "jp": "<d48><v13><u><g>…<w1500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4050.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4050<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4060.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4060<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4070.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4070<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4070_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4070<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4080.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4080<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4090_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4090<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4100.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4100<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4101.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4101<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4102.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4102<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4104.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4104<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4105.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4105<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4110.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4110<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4120.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4130.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4130<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4140.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4140<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4150.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4150<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4160.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4160<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4170.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4170<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4180.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4180<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4190.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4190<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e4200.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e4200<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5000.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5000<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5010<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5020.e#text:0/JPN/4",
+  "jp": "<d48><v4><u><g>…<w1500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5040.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5040<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5050.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5050<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5060.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5060<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5070.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5070<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5080.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5080<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5090.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5090<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5100.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5100<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5110.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5110<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5120.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5120<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5130.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5130<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5130_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5180<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5135.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5135<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5140.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5140<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5150.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5150<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5150.e#text:0/JPN/20",
+  "jp": "<d48><v20><u><g>？<w1500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5160.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5160<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5170.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5170<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5170.e#text:0/JPN/11",
+  "jp": "<d48><v11><u><g>？<w1250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5170.e#text:0/JPN/12",
+  "jp": "<d48><v12><u><g>？<w1250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5180.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5180<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5190.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5190<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5200.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5200<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e5210.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e5210<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6000.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6000<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6010<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6011.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6011<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6012.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6012<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6013.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6013<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6014.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6014<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6015.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6015<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6016.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6016<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6020_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6020_020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6030.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6030<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6040.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6040<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6050.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6050<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6052.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6052<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6052.e#text:0/JPN/5",
+  "jp": "<d48><v5><u><g>……<w1500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6052.e#text:0/JPN/8",
+  "jp": "<d48><v8><u><g>？？<w1500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6054.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6054<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6060.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6060<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6060_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6060<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6060_020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6060<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6060_030.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6060<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6060_040.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6060<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e6070.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e6070<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e7000.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e7000<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e7010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e7010<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e7020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e7020<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e7030.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e7030<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e7040.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e7040<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e7050.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e7050<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e7060.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e7060<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e7070.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e7070<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e7080.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e7080<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e7100.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e7100<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e7100_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e7100<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8000.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8000<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8005.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8005<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8010<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8010_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8010<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8022.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8022<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8023.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8023<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8029.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8029<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8040.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8040<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8042.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8042<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8050<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/1",
+  "jp": "<d48><v1><u><w3750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/2",
+  "jp": "<d48><v2><u><w4250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/3",
+  "jp": "<d48><v3><u><w2250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/4",
+  "jp": "<d48><v4><u><w9500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/5",
+  "jp": "<d48><v5><u><w2250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/6",
+  "jp": "<d48><v6><u><w6500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/7",
+  "jp": "<d48><v7><u><w2000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/8",
+  "jp": "<d48><v8><u><w5000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/9",
+  "jp": "<d48><v9><u><w8750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/10",
+  "jp": "<d48><v10><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/11",
+  "jp": "<d48><v11><u><w7000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/12",
+  "jp": "<d48><v12><u><w8000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/13",
+  "jp": "<d48><v13><u><w7250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/14",
+  "jp": "<d48><v14><u><w8250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/15",
+  "jp": "<d48><v15><u><w10250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/16",
+  "jp": "<d48><v16><u><w4000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/17",
+  "jp": "<d48><v17><u><w3500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/18",
+  "jp": "<d48><v18><u><w2000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/19",
+  "jp": "<d48><v19><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/20",
+  "jp": "<d48><v20><u><w4500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/21",
+  "jp": "<d48><v21><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/22",
+  "jp": "<d48><v22><u><w1750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/23",
+  "jp": "<d48><v23><u><w2500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050.e#text:0/JPN/24",
+  "jp": "<d48><v24><u><w12250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8050<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/1",
+  "jp": "<d48><v1><u><w3750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/2",
+  "jp": "<d48><v2><u><w4250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/3",
+  "jp": "<d48><v3><u><w2250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/4",
+  "jp": "<d48><v4><u><w9500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/5",
+  "jp": "<d48><v5><u><w2250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/6",
+  "jp": "<d48><v6><u><w6500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/7",
+  "jp": "<d48><v7><u><w2000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/8",
+  "jp": "<d48><v8><u><w5000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/9",
+  "jp": "<d48><v9><u><w8750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/10",
+  "jp": "<d48><v10><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/11",
+  "jp": "<d48><v11><u><w7000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/12",
+  "jp": "<d48><v12><u><w8000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/13",
+  "jp": "<d48><v13><u><w7250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/14",
+  "jp": "<d48><v14><u><w8250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/15",
+  "jp": "<d48><v15><u><w10250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/16",
+  "jp": "<d48><v16><u><w4000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/17",
+  "jp": "<d48><v17><u><w3500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/18",
+  "jp": "<d48><v18><u><w2000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/19",
+  "jp": "<d48><v19><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/20",
+  "jp": "<d48><v20><u><w4500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/21",
+  "jp": "<d48><v21><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/22",
+  "jp": "<d48><v22><u><w1750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/23",
+  "jp": "<d48><v23><u><w2500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_005.e#text:0/JPN/24",
+  "jp": "<d48><v24><u><w12250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8050<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/1",
+  "jp": "<d48><v1><u><w3750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/2",
+  "jp": "<d48><v2><u><w4250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/3",
+  "jp": "<d48><v3><u><w2250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/4",
+  "jp": "<d48><v4><u><w9500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/5",
+  "jp": "<d48><v5><u><w2250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/6",
+  "jp": "<d48><v6><u><w6500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/7",
+  "jp": "<d48><v7><u><w2000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/8",
+  "jp": "<d48><v8><u><w5000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/9",
+  "jp": "<d48><v9><u><w8750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/10",
+  "jp": "<d48><v10><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/11",
+  "jp": "<d48><v11><u><w7000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/12",
+  "jp": "<d48><v12><u><w8000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/13",
+  "jp": "<d48><v13><u><w7250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/14",
+  "jp": "<d48><v14><u><w8250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/15",
+  "jp": "<d48><v15><u><w10250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/16",
+  "jp": "<d48><v16><u><w4000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/17",
+  "jp": "<d48><v17><u><w3500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/18",
+  "jp": "<d48><v18><u><w2000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/19",
+  "jp": "<d48><v19><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/20",
+  "jp": "<d48><v20><u><w4500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/21",
+  "jp": "<d48><v21><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/22",
+  "jp": "<d48><v22><u><w1750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/23",
+  "jp": "<d48><v23><u><w2500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_010.e#text:0/JPN/24",
+  "jp": "<d48><v24><u><w12250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8050<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/1",
+  "jp": "<d48><v1><u><w3750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/2",
+  "jp": "<d48><v2><u><w4250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/3",
+  "jp": "<d48><v3><u><w2250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/4",
+  "jp": "<d48><v4><u><w9500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/5",
+  "jp": "<d48><v5><u><w2250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/6",
+  "jp": "<d48><v6><u><w6500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/7",
+  "jp": "<d48><v7><u><w2000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/8",
+  "jp": "<d48><v8><u><w5000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/9",
+  "jp": "<d48><v9><u><w8750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/10",
+  "jp": "<d48><v10><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/11",
+  "jp": "<d48><v11><u><w7000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/12",
+  "jp": "<d48><v12><u><w8000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/13",
+  "jp": "<d48><v13><u><w7250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/14",
+  "jp": "<d48><v14><u><w8250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/15",
+  "jp": "<d48><v15><u><w10250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/16",
+  "jp": "<d48><v16><u><w4000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/17",
+  "jp": "<d48><v17><u><w3500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/18",
+  "jp": "<d48><v18><u><w2000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/19",
+  "jp": "<d48><v19><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/20",
+  "jp": "<d48><v20><u><w4500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/21",
+  "jp": "<d48><v21><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/22",
+  "jp": "<d48><v22><u><w1750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/23",
+  "jp": "<d48><v23><u><w2500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_020.e#text:0/JPN/24",
+  "jp": "<d48><v24><u><w12250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8050<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/1",
+  "jp": "<d48><v1><u><w3750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/2",
+  "jp": "<d48><v2><u><w4250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/3",
+  "jp": "<d48><v3><u><w2250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/4",
+  "jp": "<d48><v4><u><w9500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/5",
+  "jp": "<d48><v5><u><w2250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/6",
+  "jp": "<d48><v6><u><w6500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/7",
+  "jp": "<d48><v7><u><w2000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/8",
+  "jp": "<d48><v8><u><w5000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/9",
+  "jp": "<d48><v9><u><w8750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/10",
+  "jp": "<d48><v10><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/11",
+  "jp": "<d48><v11><u><w7000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/12",
+  "jp": "<d48><v12><u><w8000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/13",
+  "jp": "<d48><v13><u><w7250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/14",
+  "jp": "<d48><v14><u><w8250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/15",
+  "jp": "<d48><v15><u><w10250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/16",
+  "jp": "<d48><v16><u><w4000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/17",
+  "jp": "<d48><v17><u><w3500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/18",
+  "jp": "<d48><v18><u><w2000>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/19",
+  "jp": "<d48><v19><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/20",
+  "jp": "<d48><v20><u><w4500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/21",
+  "jp": "<d48><v21><u><w7750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/22",
+  "jp": "<d48><v22><u><w1750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/23",
+  "jp": "<d48><v23><u><w2500>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8050_030.e#text:0/JPN/24",
+  "jp": "<d48><v24><u><w12250>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8060.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8060<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8060_010.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8060<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8070.e#text:0/JPN/0",
+  "jp": "<d48><v0><u><g>e8070<w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8070.e#text:0/JPN/1",
+  "jp": "<d48><v1><u><w2750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "cfdata/e8070.e#text:0/JPN/15",
+  "jp": "<d48><v15><u><w750>",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/0",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/54",
+  "jp": "G",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/60",
+  "jp": "/",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/81",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/87",
+  "jp": "Ⅰ",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/88",
+  "jp": "Ⅱ",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/92",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/150",
+  "jp": "×",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/151",
+  "jp": "－",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/152",
+  "jp": "＋",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:0/JPN/213",
+  "jp": "P",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:2/JPN/3",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:2/JPN/7",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:2/JPN/11",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:2/JPN/15",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:2/JPN/19",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:2/JPN/23",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/8",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/9",
+  "jp": "<g>? ? ? ? ? ?",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/18",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/19",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/25",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/26",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/27",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/28",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/29",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/35",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/36",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/37",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/38",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/39",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/46",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/47",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/48",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/49",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/56",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/57",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/58",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/59",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/67",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/68",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/69",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/77",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/78",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/79",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/89",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:3/JPN/90",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/0",
+  "jp": "? ? ? ? ? ?",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/2",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/6",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/51",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/69",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/70",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/71",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/72",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/73",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/74",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/75",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/76",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/77",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/78",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/79",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:4/JPN/80",
+  "jp": "",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/426",
+  "jp": "\\n",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/427",
+  "jp": "\\n",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/428",
+  "jp": "\\n",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/429",
+  "jp": "\\n",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/431",
+  "jp": "\\n",
+  "zh": ""
+ },
+ {
+  "stable_id": "eboot.elf#text:13/JPN/432",
+  "jp": "\\n",
+  "zh": ""
+ }
+]

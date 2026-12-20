@@ -1,0 +1,257 @@
+[
+ {
+  "jp_term": "アレグレット",
+  "canonical_zh": "阿雷格雷托",
+  "forbidden_variants": "亚雷格雷特|阿莱克莱特"
+ },
+ {
+  "jp_term": "ポルカ",
+  "canonical_zh": "波尔卡",
+  "forbidden_variants": "波露卡|波尔嘉"
+ },
+ {
+  "jp_term": "ビート",
+  "canonical_zh": "毕特",
+  "forbidden_variants": "比特|比托"
+ },
+ {
+  "jp_term": "ショパン",
+  "canonical_zh": "肖邦",
+  "forbidden_variants": "萧邦"
+ },
+ {
+  "jp_term": "ビオラ",
+  "canonical_zh": "薇奥拉",
+  "forbidden_variants": "维奥拉|比奥拉"
+ },
+ {
+  "jp_term": "サルサ",
+  "canonical_zh": "萨尔萨",
+  "forbidden_variants": "莎尔莎|萨尔莎"
+ },
+ {
+  "jp_term": "マーチ",
+  "canonical_zh": "玛琪",
+  "forbidden_variants": "玛奇|马奇"
+ },
+ {
+  "jp_term": "ジルバ",
+  "canonical_zh": "吉尔巴",
+  "forbidden_variants": "爵士|吉鲁巴"
+ },
+ {
+  "jp_term": "ファルセット",
+  "canonical_zh": "法尔塞托",
+  "forbidden_variants": "法尔赛托"
+ },
+ {
+  "jp_term": "クラベス",
+  "canonical_zh": "克拉维斯",
+  "forbidden_variants": "克拉贝斯|克拉维丝"
+ },
+ {
+  "jp_term": "ワルツ",
+  "canonical_zh": "华尔兹",
+  "forbidden_variants": "瓦尔茨|华尔滋"
+ },
+ {
+  "jp_term": "レガート",
+  "canonical_zh": "莱加托",
+  "forbidden_variants": "雷加托"
+ },
+ {
+  "jp_term": "クレッシェンド",
+  "canonical_zh": "克雷仙多",
+  "forbidden_variants": "克雷森多"
+ },
+ {
+  "jp_term": "セレナーデ",
+  "canonical_zh": "瑟蕾娜德",
+  "forbidden_variants": "塞蕾娜德|瑟蕾娜提"
+ },
+ {
+  "jp_term": "フーガ",
+  "canonical_zh": "赋格",
+  "forbidden_variants": "富加|福加"
+ },
+ {
+  "jp_term": "チューバ",
+  "canonical_zh": "图巴",
+  "forbidden_variants": "丘巴"
+ },
+ {
+  "jp_term": "ロンド",
+  "canonical_zh": "朗多",
+  "forbidden_variants": "隆多"
+ },
+ {
+  "jp_term": "ソルフェージュ",
+  "canonical_zh": "索尔费日",
+  "forbidden_variants": "索尔菲奇"
+ },
+ {
+  "jp_term": "フォルテ",
+  "canonical_zh": "强音",
+  "forbidden_variants": "福尔泰|法鲁提"
+ },
+ {
+  "jp_term": "アンダンティーノ",
+  "canonical_zh": "小行板",
+  "forbidden_variants": "安达提诺|安丹提诺"
+ },
+ {
+  "jp_term": "アンダンテの町",
+  "canonical_zh": "行板镇",
+  "forbidden_variants": "安丹特镇"
+ },
+ {
+  "jp_term": "テヌート",
+  "canonical_zh": "保持音",
+  "forbidden_variants": "特努托|提诺特"
+ },
+ {
+  "jp_term": "リタルダント",
+  "canonical_zh": "渐慢镇",
+  "forbidden_variants": "利塔尔丹多|里达鲁旦特|里塔尔丹多"
+ },
+ {
+  "jp_term": "アゴゴ",
+  "canonical_zh": "阿哥哥",
+  "forbidden_variants": "阿戈戈"
+ },
+ {
+  "jp_term": "サビ平原",
+  "canonical_zh": "副歌平原",
+  "forbidden_variants": "萨比平原"
+ },
+ {
+  "jp_term": "フェルマータ",
+  "canonical_zh": "延长记号",
+  "forbidden_variants": "菲尔马塔|费尔马塔"
+ },
+ {
+  "jp_term": "グリッサンド",
+  "canonical_zh": "滑奏绝壁",
+  "forbidden_variants": "格里桑多绝壁|格里桑多"
+ },
+ {
+  "jp_term": "アダージョ",
+  "canonical_zh": "柔板",
+  "forbidden_variants": "阿达乔"
+ },
+ {
+  "jp_term": "カンタービレ",
+  "canonical_zh": "如歌旅店",
+  "forbidden_variants": "坎塔比莱"
+ },
+ {
+  "jp_term": "レント墓地",
+  "canonical_zh": "慢板墓地",
+  "forbidden_variants": "伦托墓地"
+ },
+ {
+  "jp_term": "ドルチェ",
+  "canonical_zh": "柔美号",
+  "forbidden_variants": "多尔切"
+ },
+ {
+  "jp_term": "シャープ大雪山",
+  "canonical_zh": "升号大雪山",
+  "forbidden_variants": "夏普大雪山"
+ },
+ {
+  "jp_term": "ワウ溶岩洞",
+  "canonical_zh": "哇音熔岩洞",
+  "forbidden_variants": "瓦乌熔岩洞"
+ },
+ {
+  "jp_term": "チェレスタ",
+  "canonical_zh": "钢片琴",
+  "forbidden_variants": "切莱斯塔"
+ },
+ {
+  "jp_term": "トゥコーダ",
+  "canonical_zh": "至尾声遗迹",
+  "forbidden_variants": "图科达遗迹|图科达"
+ },
+ {
+  "jp_term": "ロック山",
+  "canonical_zh": "摇滚山",
+  "forbidden_variants": "洛克山"
+ },
+ {
+  "jp_term": "エレジー",
+  "canonical_zh": "哀歌",
+  "forbidden_variants": "艾蕾吉|埃莱吉"
+ },
+ {
+  "jp_term": "花封薬",
+  "canonical_zh": "花封药",
+  "forbidden_variants": "花粉药"
+ },
+ {
+  "jp_term": "鉱封薬",
+  "canonical_zh": "矿封药",
+  "forbidden_variants": "矿粉药"
+ },
+ {
+  "jp_term": "ハーモニーチェイン",
+  "canonical_zh": "和声连携",
+  "forbidden_variants": "和谐连锁|协奏连击"
+ },
+ {
+  "jp_term": "パーティクラス",
+  "canonical_zh": "队伍等级",
+  "forbidden_variants": "派对等级|小队阶级"
+ },
+ {
+  "jp_term": "ユニゾン",
+  "canonical_zh": "齐奏",
+  "forbidden_variants": ""
+ },
+ {
+  "jp_term": "ラメント",
+  "canonical_zh": "悲叹",
+  "forbidden_variants": ""
+ },
+ {
+  "jp_term": "王家の鏡ラメント",
+  "canonical_zh": "王家之镜·悲叹",
+  "forbidden_variants": ""
+ },
+ {
+  "jp_term": "サブイ様",
+  "canonical_zh": "萨布伊大人",
+  "forbidden_variants": ""
+ },
+ {
+  "jp_term": "サブイ様教団",
+  "canonical_zh": "萨布伊大人教团",
+  "forbidden_variants": ""
+ },
+ {
+  "jp_term": "子犬のワルツ",
+  "canonical_zh": "小狗圆舞曲",
+  "forbidden_variants": ""
+ },
+ {
+  "jp_term": "キャラクターフォト",
+  "canonical_zh": "角色照片",
+  "forbidden_variants": ""
+ },
+ {
+  "jp_term": "Golby",
+  "canonical_zh": "戈尔比",
+  "forbidden_variants": ""
+ },
+ {
+  "jp_term": "Trt.",
+  "canonical_zh": "信赖",
+  "forbidden_variants": ""
+ },
+ {
+  "jp_term": "エネミー技",
+  "canonical_zh": "敌方技能",
+  "forbidden_variants": ""
+ }
+]
